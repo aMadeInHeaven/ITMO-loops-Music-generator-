@@ -1,0 +1,4765 @@
+bpm 108
+
+instrument guitar sampler
+    sample=../samples/lessus.wav
+    root=D2
+    attack=0.004
+    release=0.18
+    effect gain gain=1.4
+    effect echo delay=0.035 decay=0.2
+end
+
+instrument guitar1 sampler
+    sample=../samples/hihc.wav
+    root=D2
+    attack=0.004
+    release=0.18
+    effect gain gain=0.5
+end
+
+instrument bass sampler
+    sample=../samples/piano.wav
+    root=C1
+    attack=0.015
+    release=0.25
+    effect gain gain=0.7
+    effect echo delay=0.035 decay=0.1
+end
+
+
+instrument lead sampler
+    sample=../samples/meow.wav
+    root=C4
+    attack=0.02
+    release=0.05
+    effect gain gain=0.6
+end
+
+instrument kick sampler
+    sample=../samples/kick.wav
+    root=C2
+    attack=0.001
+    release=0.14
+    effect gain gain=1.8
+end
+
+pattern main resolution 96
+    0 kick F2 24 39
+    0 kick C2 24 39
+    24 kick G2 24 39
+    48 kick F2 24 39
+    72 kick D2 24 39
+    120 kick D2 24 39
+    144 kick F2 24 39
+    144 kick C2 24 39
+    168 kick G2 24 39
+    192 kick F2 24 39
+    216 kick D2 24 39
+    264 kick D2 24 39
+    288 kick F2 24 39
+    288 kick C2 24 39
+    312 kick G2 24 39
+    336 kick F2 24 39
+    360 kick D2 24 39
+    408 kick D2 24 39
+    432 kick F2 24 39
+    432 kick C2 24 39
+    456 kick G2 24 39
+    480 kick F2 24 39
+    504 kick D2 24 39
+    552 kick D2 24 39
+    576 kick F2 24 39
+    576 kick C2 24 39
+    600 kick G2 24 39
+    624 kick F2 24 39
+    648 kick D2 24 39
+    696 kick D2 24 39
+    720 kick F2 24 39
+    720 kick C2 24 39
+    744 kick G2 24 39
+    768 kick F2 24 39
+    792 kick D2 24 39
+    840 kick D2 24 39
+    864 kick F2 24 39
+    864 kick C2 24 39
+    888 kick G2 24 39
+    912 kick F2 24 39
+    936 kick D2 24 39
+    984 kick D2 24 39
+    1008 kick F2 24 39
+    1008 kick C2 24 39
+    1032 kick G2 24 39
+    1056 kick F2 24 39
+    1080 kick D2 24 39
+    1128 kick D2 24 39
+    1152 kick F2 24 39
+    1152 kick C2 24 39
+    1176 kick G2 24 39
+    1200 kick F2 24 39
+    1224 kick D2 24 39
+    1272 kick D2 24 39
+    1296 kick F2 24 39
+    1296 kick C2 24 39
+    1320 kick G2 24 39
+    1344 kick F2 24 39
+    1368 kick D2 24 39
+    1416 kick D2 24 39
+    1440 kick F2 24 39
+    1440 kick C2 24 39
+    1464 kick G2 24 39
+    1488 kick F2 24 39
+    1512 kick D2 24 39
+    1560 kick D2 24 39
+    1584 kick F2 24 39
+    1584 kick C2 24 39
+    1608 kick G2 24 39
+    1632 kick F2 24 39
+    1656 kick D2 24 39
+    1704 kick D2 24 39
+    1728 kick C2 24 39
+    1728 kick F2 24 39
+    1752 kick G2 24 39
+    1776 kick F2 24 39
+    1800 kick D2 24 39
+    1848 kick D2 24 39
+    1872 kick F2 24 39
+    1872 kick C2 24 39
+    1896 kick G2 24 39
+    1920 kick F2 24 39
+    1944 kick D2 24 39
+    1992 kick D2 24 39
+    2016 kick F2 24 39
+    2016 kick C2 24 39
+    2040 kick G2 24 39
+    2064 kick F2 24 39
+    2088 kick D2 24 39
+    2136 kick D2 24 39
+    2160 kick F2 24 39
+    2160 kick C2 24 39
+    2184 kick G2 24 39
+    2208 kick F2 24 39
+    2232 kick D2 24 39
+    2280 kick D2 24 39
+    2304 kick C2 24 39
+    2304 kick F2 24 39
+    2328 kick G2 24 39
+    2352 kick F2 24 39
+    2376 kick D2 24 39
+    2424 kick D2 24 39
+    2448 kick F2 24 39
+    2448 kick C2 24 39
+    2472 kick G2 24 39
+    2496 kick F2 24 39
+    2520 kick D2 24 39
+    2568 kick D2 24 39
+    2592 kick F2 24 39
+    2592 kick C2 24 39
+    2616 kick G2 24 39
+    2640 kick F2 24 39
+    2664 kick D2 24 39
+    2712 kick D2 24 39
+    2736 kick F2 24 39
+    2736 kick C2 24 39
+    2760 kick G2 24 39
+    2784 kick F2 24 39
+    2808 kick D2 24 39
+    2856 kick D2 24 39
+    2880 kick F2 24 39
+    2880 kick C2 24 39
+    2904 kick G2 24 39
+    2928 kick F2 24 39
+    2952 kick D2 24 39
+    3000 kick D2 24 39
+    3024 kick C2 24 39
+    3024 kick F2 24 39
+    3048 kick G2 24 39
+    3072 kick F2 24 39
+    3096 kick D2 24 39
+    3144 kick D2 24 39
+    3168 kick F2 24 39
+    3168 kick C2 24 39
+    3192 kick G2 24 39
+    3216 kick F2 24 39
+    3240 kick D2 24 39
+    3288 kick D2 24 39
+    3312 kick F2 24 39
+    3312 kick C2 24 39
+    3336 kick G2 24 39
+    3360 kick F2 24 39
+    3384 kick D2 24 39
+    3432 kick D2 24 39
+    3456 kick C2 24 39
+    3456 kick F2 24 39
+    3480 kick G2 24 39
+    3504 kick F2 24 39
+    3528 kick D2 24 39
+    3576 kick D2 24 39
+    3600 kick C2 24 39
+    3600 kick F2 24 39
+    3624 kick G2 24 39
+    3648 kick F2 24 39
+    3672 kick D2 24 39
+    3720 kick D2 24 39
+    3744 kick C2 24 39
+    3744 kick F2 24 39
+    3768 kick G2 24 39
+    3792 kick F2 24 39
+    3816 kick D2 24 39
+    3864 kick D2 24 39
+    3888 kick C2 24 39
+    3888 kick F2 24 39
+    3912 kick G2 24 39
+    3936 kick F2 24 39
+    3960 kick D2 24 39
+    4008 kick D2 24 39
+    4032 kick C2 24 39
+    4032 kick F2 24 39
+    4056 kick G2 24 39
+    4080 kick F2 24 39
+    4104 kick D2 24 39
+    4152 kick D2 24 39
+    4176 kick C2 24 39
+    4176 kick F2 24 39
+    4200 kick G2 24 39
+    4224 kick F2 24 39
+    4248 kick D2 24 39
+    4296 kick D2 24 39
+    4320 kick C2 24 39
+    4320 kick F2 24 39
+    4344 kick G2 24 39
+    4368 kick F2 24 39
+    4392 kick D2 24 39
+    4440 kick D2 24 39
+    4464 kick F2 24 39
+    4464 kick C2 24 39
+    4488 kick G2 24 39
+    4512 kick F2 24 39
+    4536 kick D2 24 39
+    4584 kick D2 24 39
+    4608 kick C2 24 39
+    4608 kick F2 24 39
+    4632 kick G2 24 39
+    4656 kick F2 24 39
+    4680 kick D2 24 39
+    4728 kick D2 24 39
+    4752 kick C2 24 39
+    4752 kick F2 24 39
+    4776 kick G2 24 39
+    4800 kick F2 24 39
+    4824 kick D2 24 39
+    4872 kick D2 24 39
+    4896 kick F2 24 39
+    4896 kick C2 24 39
+    4920 kick G2 24 39
+    4944 kick F2 24 39
+    4968 kick D2 24 39
+    5016 kick D2 24 39
+    5040 kick F2 24 39
+    5040 kick C2 24 39
+    5064 kick G2 24 39
+    5088 kick F2 24 39
+    5112 kick D2 24 39
+    5160 kick D2 24 39
+    5184 kick F2 24 39
+    5184 kick C2 24 39
+    5208 kick G2 24 39
+    5232 kick F2 24 39
+    5256 kick D2 24 39
+    5304 kick D2 24 39
+    5328 kick C2 24 39
+    5328 kick F2 24 39
+    5352 kick G2 24 39
+    5376 kick F2 24 39
+    5400 kick D2 24 39
+    5448 kick D2 24 39
+    5472 kick C2 24 39
+    5472 kick F2 24 39
+    5496 kick G2 24 39
+    5520 kick F2 24 39
+    5544 kick D2 24 39
+    5592 kick D2 24 39
+    5616 kick F2 24 39
+    5616 kick C2 24 39
+    5640 kick G2 24 39
+    5664 kick F2 24 39
+    5688 kick D2 24 39
+    5736 kick D2 24 39
+    5760 kick F2 24 39
+    5760 kick C2 24 39
+    5784 kick G2 24 39
+    5808 kick F2 24 39
+    5832 kick D2 24 39
+    5880 kick D2 24 39
+    5904 kick F2 24 39
+    5904 kick C2 24 39
+    5928 kick G2 24 39
+    5952 kick F2 24 39
+    5976 kick D2 24 39
+    6024 kick D2 24 39
+    6048 kick F2 24 39
+    6048 kick C2 24 39
+    6072 kick G2 24 39
+    6096 kick F2 24 39
+    6120 kick D2 24 39
+    6168 kick D2 24 39
+    6192 kick F2 24 39
+    6192 kick C2 24 39
+    6216 kick G2 24 39
+    6240 kick F2 24 39
+    6264 kick D2 24 39
+    6312 kick D2 24 39
+    6336 kick F2 24 39
+    6336 kick C2 24 39
+    6360 kick G2 24 39
+    6384 kick F2 24 39
+    6408 kick D2 24 39
+    6456 kick D2 24 39
+    6480 kick C2 24 39
+    6480 kick F2 24 39
+    6504 kick G2 24 39
+    6528 kick F2 24 39
+    6552 kick D2 24 39
+    6600 kick D2 24 39
+    6624 kick C2 24 39
+    6624 kick F2 24 39
+    6648 kick G2 24 39
+    6672 kick F2 24 39
+    6696 kick D2 24 39
+    6744 kick D2 24 39
+    6768 kick C2 24 39
+    6768 kick F2 24 39
+    6792 kick G2 24 39
+    6816 kick F2 24 39
+    6840 kick D2 24 39
+    6888 kick D2 24 39
+    6912 kick C2 24 39
+    6912 kick F2 24 39
+    6936 kick G2 24 39
+    6960 kick F2 24 39
+    6984 kick D2 24 39
+    7032 kick D2 24 39
+    7056 kick F2 24 39
+    7056 kick C2 24 39
+    7080 kick G2 24 39
+    7104 kick F2 24 39
+    7128 kick D2 24 39
+    7176 kick D2 24 39
+    7200 kick F2 24 39
+    7200 kick C2 24 39
+    7224 kick G2 24 39
+    7248 kick F2 24 39
+    7272 kick D2 24 39
+    7320 kick D2 24 39
+    7344 kick F2 24 39
+    7344 kick C2 24 39
+    7368 kick G2 24 39
+    7392 kick F2 24 39
+    7416 kick D2 24 39
+    7464 kick D2 24 39
+    7488 kick F2 24 39
+    7488 kick C2 24 39
+    7512 kick G2 24 39
+    7536 kick F2 24 39
+    7560 kick D2 24 39
+    7608 kick D2 24 39
+    7632 kick F2 24 39
+    7632 kick C2 24 39
+    7656 kick G2 24 39
+    7680 kick F2 24 39
+    7704 kick D2 24 39
+    7752 kick D2 24 39
+    7776 kick F2 24 39
+    7776 kick C2 24 39
+    7800 kick G2 24 39
+    7824 kick F2 24 39
+    7848 kick D2 24 39
+    7896 kick D2 24 39
+    7920 kick F2 24 39
+    7920 kick C2 24 39
+    7944 kick G2 24 39
+    7968 kick F2 24 39
+    7992 kick D2 24 39
+    8040 kick D2 24 39
+    8064 kick F2 24 39
+    8064 kick C2 24 39
+    8088 kick G2 24 39
+    8112 kick F2 24 39
+    8136 kick D2 24 39
+    8184 kick D2 24 39
+    8208 kick F2 24 39
+    8208 kick C2 24 39
+    8232 kick G2 24 39
+    8256 kick F2 24 39
+    8280 kick D2 24 39
+    8328 kick D2 24 39
+    8352 kick F2 24 39
+    8352 kick C2 24 39
+    8376 kick G2 24 39
+    8400 kick F2 24 39
+    8424 kick D2 24 39
+    8472 kick D2 24 39
+    8496 kick F2 24 39
+    8496 kick C2 24 39
+    8520 kick G2 24 39
+    8544 kick F2 24 39
+    8568 kick D2 24 39
+    8616 kick D2 24 39
+    8640 kick F2 24 39
+    8640 kick C2 24 39
+    8664 kick G2 24 39
+    8688 kick F2 24 39
+    8712 kick D2 24 39
+    8760 kick D2 24 39
+    8784 kick F2 24 39
+    8784 kick C2 24 39
+    8808 kick G2 24 39
+    8832 kick F2 24 39
+    8856 kick D2 24 39
+    8904 kick D2 24 39
+    8928 kick C2 24 39
+    8928 kick F2 24 39
+    8952 kick G2 24 39
+    8976 kick F2 24 39
+    9000 kick D2 24 39
+    9048 kick D2 24 39
+    9072 kick C2 24 39
+    9072 kick F2 24 39
+    9096 kick G2 24 39
+    9120 kick F2 24 39
+    9144 kick D2 24 39
+    9192 kick D2 24 39
+    9216 kick C2 24 39
+    9216 kick F2 24 39
+    9240 kick G2 24 39
+    9264 kick F2 24 39
+    9288 kick D2 24 39
+    9336 kick D2 24 39
+    9360 kick F2 24 39
+    9360 kick C2 24 39
+    9384 kick G2 24 39
+    9408 kick F2 24 39
+    9432 kick D2 24 39
+    9480 kick D2 24 39
+    9504 kick F2 24 39
+    9504 kick C2 24 39
+    9528 kick G2 24 39
+    9552 kick F2 24 39
+    9576 kick D2 24 39
+    9624 kick D2 24 39
+    9648 kick F2 24 39
+    9648 kick C2 24 39
+    9672 kick G2 24 39
+    9696 kick F2 24 39
+    9720 kick D2 24 39
+    9768 kick D2 24 39
+    9792 kick F2 24 39
+    9792 kick C2 24 39
+    9816 kick G2 24 39
+    9840 kick F2 24 39
+    9864 kick D2 24 39
+    9912 kick D2 24 39
+    9936 kick C2 24 39
+    9936 kick F2 24 39
+    9960 kick G2 24 39
+    9984 kick F2 24 39
+    10008 kick D2 24 39
+    10056 kick D2 24 39
+    10080 kick C2 24 39
+    10080 kick F2 24 39
+    10104 kick G2 24 39
+    10128 kick F2 24 39
+    10152 kick D2 24 39
+    10200 kick D2 24 39
+    10224 kick C2 24 39
+    10224 kick F2 24 39
+    10248 kick G2 24 39
+    10272 kick F2 24 39
+    10296 kick D2 24 39
+    10344 kick D2 24 39
+    10368 kick C2 24 39
+    10368 kick F2 24 39
+    10392 kick G2 24 39
+    10416 kick F2 24 39
+    10440 kick D2 24 39
+    10488 kick D2 24 39
+    10512 kick F2 24 39
+    10512 kick C2 24 39
+    10536 kick G2 24 39
+    10560 kick F2 24 39
+    10584 kick D2 24 39
+    10632 kick D2 24 39
+    10656 kick F2 24 39
+    10656 kick C2 24 39
+    10680 kick G2 24 39
+    10704 kick F2 24 39
+    10728 kick D2 24 39
+    10776 kick D2 24 39
+    10800 kick F2 24 39
+    10800 kick C2 24 39
+    10824 kick G2 24 39
+    10848 kick F2 24 39
+    10872 kick D2 24 39
+    10920 kick D2 24 39
+    10944 kick F2 24 39
+    10944 kick C2 24 39
+    10968 kick G2 24 39
+    10992 kick F2 24 39
+    11016 kick D2 24 39
+    11064 kick D2 24 39
+    11088 kick F2 24 39
+    11088 kick C2 24 39
+    11112 kick G2 24 39
+    11136 kick F2 24 39
+    11160 kick D2 24 39
+    11208 kick D2 24 39
+    11232 kick F2 24 39
+    11256 kick G2 24 39
+    11280 kick F2 24 39
+    11304 kick D2 24 39
+    11352 kick D2 24 39
+    11376 kick C2 24 39
+    11376 kick F2 24 39
+    11400 kick G2 24 39
+    11424 kick F2 24 39
+    11448 kick D2 24 39
+    11496 kick D2 24 39
+    11520 kick F3 24 39
+    11520 kick C2 24 39
+    11520 kick C#3 24 39
+    11592 kick F3 24 39
+    11592 kick D2 24 39
+    11640 kick C2 24 39
+    11664 kick F3 24 39
+    11712 kick C2 24 39
+    11712 kick D2 24 39
+    11736 kick F3 24 39
+    11784 kick C2 24 39
+    11784 kick C#3 24 39
+    11808 kick F3 24 39
+    11856 kick C2 24 39
+    11880 kick F3 24 39
+    11880 kick D2 24 39
+    11928 kick C2 24 39
+    11952 kick F3 24 39
+    12000 kick C2 24 39
+    12024 kick F3 24 39
+    12024 kick D2 24 39
+    12072 kick C#3 24 39
+    12072 kick C2 24 39
+    12096 kick F3 24 39
+    12144 kick C2 24 39
+    12168 kick D2 24 39
+    12168 kick F3 24 39
+    12216 kick C2 24 39
+    12240 kick F3 24 39
+    12288 kick C2 24 39
+    12312 kick F3 24 39
+    12312 kick D2 24 39
+    12360 kick C2 24 39
+    12360 kick C#3 24 39
+    12384 kick F3 24 39
+    12432 kick C2 24 39
+    12456 kick F3 24 39
+    12456 kick D2 24 39
+    12504 kick C2 24 39
+    12528 kick F3 24 39
+    12528 kick D2 24 39
+    12576 kick C2 24 39
+    12600 kick D2 24 39
+    12600 kick F3 24 39
+    12648 kick C2 24 39
+    12648 kick C#3 24 39
+    12648 kick F3 24 39
+    12744 kick D2 24 39
+    12744 kick F3 24 39
+    12792 kick C2 24 39
+    12816 kick F3 24 39
+    12864 kick C2 24 39
+    12888 kick D2 24 39
+    12888 kick F3 24 39
+    12936 kick C2 24 39
+    12936 kick C#3 24 39
+    12960 kick F3 24 39
+    13008 kick C2 24 39
+    13032 kick F3 24 39
+    13032 kick D2 24 39
+    13080 kick C2 24 39
+    13104 kick F3 24 39
+    13152 kick C2 24 39
+    13176 kick F3 24 39
+    13176 kick D2 24 39
+    13224 kick C2 24 39
+    13224 kick C#3 24 39
+    13248 kick F3 24 39
+    13296 kick C2 24 39
+    13320 kick F3 24 39
+    13320 kick D2 24 39
+    13368 kick C2 24 39
+    13392 kick F3 24 39
+    13440 kick C2 24 39
+    13464 kick D2 24 39
+    13464 kick F3 24 39
+    13512 kick C2 24 39
+    13512 kick C#3 24 39
+    13536 kick F3 24 39
+    13584 kick C2 24 39
+    13608 kick D2 24 39
+    13608 kick F3 24 39
+    13656 kick C2 24 39
+    13680 kick D2 24 39
+    13680 kick F3 24 39
+    13704 kick D2 24 39
+    13728 kick D2 24 39
+    13752 kick D2 24 39
+    13776 kick D2 24 39
+    13800 kick D2 24 39
+    13824 kick C2 24 39
+    13824 kick A#2 24 39
+    13824 kick C#3 24 39
+    13896 kick D2 24 39
+    13896 kick A#2 24 39
+    13944 kick D2 24 39
+    13968 kick C2 24 39
+    13968 kick A#2 24 39
+    14040 kick D2 24 39
+    14040 kick A#2 24 39
+    14088 kick D2 24 39
+    14112 kick C2 24 39
+    14112 kick A#2 24 39
+    14184 kick D2 24 39
+    14184 kick A#2 24 39
+    14232 kick D2 24 39
+    14256 kick C2 24 39
+    14256 kick A#2 24 39
+    14328 kick D2 24 39
+    14328 kick A#2 24 39
+    14376 kick D2 24 39
+    14400 kick C2 24 39
+    14400 kick A#2 24 39
+    14472 kick D2 24 39
+    14472 kick A#2 24 39
+    14520 kick D2 24 39
+    14544 kick C2 24 39
+    14544 kick A#2 24 39
+    14616 kick D2 24 39
+    14616 kick A#2 24 39
+    14664 kick D2 24 39
+    14688 kick C2 24 39
+    14688 kick A#2 24 39
+    14760 kick D2 24 39
+    14760 kick A#2 24 39
+    14808 kick D2 24 39
+    14832 kick C2 24 39
+    14832 kick A#2 24 39
+    14904 kick D2 24 39
+    14904 kick A#2 24 39
+    14952 kick D2 24 39
+    14976 kick C2 24 39
+    14976 kick A#2 24 39
+    15048 kick D2 24 39
+    15048 kick A#2 24 39
+    15096 kick D2 24 39
+    15120 kick C2 24 39
+    15120 kick A#2 24 39
+    15192 kick D2 24 39
+    15192 kick A#2 24 39
+    15240 kick D2 24 39
+    15264 kick C2 24 39
+    15264 kick A#2 24 39
+    15336 kick D2 24 39
+    15336 kick A#2 24 39
+    15384 kick D2 24 39
+    15408 kick C2 24 39
+    15408 kick A#2 24 39
+    15480 kick D2 24 39
+    15480 kick A#2 24 39
+    15528 kick D2 24 39
+    15552 kick C2 24 39
+    15552 kick A#2 24 39
+    15624 kick D2 24 39
+    15624 kick A#2 24 39
+    15672 kick D2 24 39
+    15696 kick C2 24 39
+    15696 kick A#2 24 39
+    15768 kick D2 24 39
+    15768 kick A#2 24 39
+    15816 kick D2 24 39
+    15840 kick C2 24 39
+    15840 kick A#2 24 39
+    15912 kick D2 24 39
+    15912 kick A#2 24 39
+    15960 kick D2 24 39
+    15984 kick C2 24 39
+    15984 kick A#2 24 39
+    16056 kick D2 24 39
+    16056 kick A#2 24 39
+    16104 kick D2 24 39
+    16128 kick C2 24 39
+    16128 kick A#2 24 39
+    16128 kick F2 24 39
+    16152 kick G2 24 39
+    16176 kick F2 24 39
+    16200 kick E2 24 39
+    16248 kick E2 24 39
+    16272 kick F2 24 39
+    16272 kick C2 24 39
+    16296 kick G2 24 39
+    16320 kick F2 24 39
+    16344 kick E2 24 39
+    16392 kick E2 24 39
+    16416 kick F2 24 39
+    16416 kick C2 24 39
+    16440 kick G2 24 39
+    16464 kick F2 24 39
+    16488 kick E2 24 39
+    16536 kick E2 24 39
+    16560 kick F2 24 39
+    16560 kick C2 24 39
+    16584 kick G2 24 39
+    16608 kick F2 24 39
+    16632 kick E2 24 39
+    16680 kick E2 24 39
+    16704 kick F2 24 39
+    16704 kick C2 24 39
+    16728 kick G2 24 39
+    16752 kick F2 24 39
+    16776 kick E2 24 39
+    16824 kick E2 24 39
+    16848 kick C2 24 39
+    16848 kick F2 24 39
+    16872 kick G2 24 39
+    16896 kick F2 24 39
+    16920 kick E2 24 39
+    16968 kick E2 24 39
+    16992 kick C2 24 39
+    16992 kick F2 24 39
+    17016 kick G2 24 39
+    17040 kick F2 24 39
+    17064 kick E2 24 39
+    17112 kick E2 24 39
+    17136 kick C2 24 39
+    17136 kick F2 24 39
+    17160 kick G2 24 39
+    17184 kick F2 24 39
+    17208 kick E2 24 39
+    17256 kick E2 24 39
+    17280 kick C2 24 39
+    17280 kick F2 24 39
+    17304 kick G2 24 39
+    17328 kick F2 24 39
+    17352 kick E2 24 39
+    17400 kick E2 24 39
+    17424 kick C2 24 39
+    17424 kick F2 24 39
+    17448 kick G2 24 39
+    17472 kick F2 24 39
+    17496 kick E2 24 39
+    17544 kick E2 24 39
+    17568 kick C2 24 39
+    17568 kick F2 24 39
+    17592 kick G2 24 39
+    17616 kick F2 24 39
+    17640 kick E2 24 39
+    17688 kick E2 24 39
+    17712 kick C2 24 39
+    17712 kick F2 24 39
+    17736 kick G2 24 39
+    17760 kick F2 24 39
+    17784 kick E2 24 39
+    17832 kick E2 24 39
+    17856 kick C2 24 39
+    17856 kick F2 24 39
+    17880 kick G2 24 39
+    17904 kick F2 24 39
+    17928 kick E2 24 39
+    17976 kick E2 24 39
+    18000 kick C2 24 39
+    18000 kick F2 24 39
+    18024 kick G2 24 39
+    18048 kick F2 24 39
+    18072 kick E2 24 39
+    18120 kick E2 24 39
+    18144 kick C2 24 39
+    18144 kick F2 24 39
+    18168 kick G2 24 39
+    18192 kick F2 24 39
+    18216 kick E2 24 39
+    18264 kick E2 24 39
+    18288 kick C2 24 39
+    18288 kick F2 24 39
+    18312 kick G2 24 39
+    18336 kick F2 24 39
+    18360 kick E2 24 39
+    18408 kick E2 24 39
+    18432 kick C2 24 39
+    18432 kick F2 24 39
+    18456 kick G2 24 39
+    18480 kick F2 24 39
+    18504 kick E2 24 39
+    18552 kick E2 24 39
+    18576 kick C2 24 39
+    18576 kick F2 24 39
+    18600 kick G2 24 39
+    18624 kick F2 24 39
+    18648 kick E2 24 39
+    18696 kick E2 24 39
+    18720 kick C2 24 39
+    18720 kick F2 24 39
+    18744 kick G2 24 39
+    18768 kick F2 24 39
+    18792 kick E2 24 39
+    18840 kick E2 24 39
+    18864 kick C2 24 39
+    18864 kick F2 24 39
+    18888 kick G2 24 39
+    18912 kick F2 24 39
+    18936 kick E2 24 39
+    18984 kick E2 24 39
+    19008 kick C2 24 39
+    19008 kick F2 24 39
+    19032 kick G2 24 39
+    19056 kick F2 24 39
+    19080 kick E2 24 39
+    19128 kick E2 24 39
+    19152 kick C2 24 39
+    19152 kick F2 24 39
+    19176 kick G2 24 39
+    19200 kick F2 24 39
+    19224 kick E2 24 39
+    19272 kick E2 24 39
+    19296 kick C2 24 39
+    19296 kick F2 24 39
+    19320 kick G2 24 39
+    19344 kick F2 24 39
+    19368 kick E2 24 39
+    19416 kick E2 24 39
+    19440 kick C2 24 39
+    19440 kick F2 24 39
+    19464 kick G2 24 39
+    19488 kick F2 24 39
+    19512 kick E2 24 39
+    19560 kick E2 24 39
+    19584 kick C2 24 39
+    19584 kick F2 24 39
+    19608 kick G2 24 39
+    19632 kick F2 24 39
+    19656 kick E2 24 39
+    19704 kick E2 24 39
+    19728 kick C2 24 39
+    19728 kick F2 24 39
+    19752 kick G2 24 39
+    19776 kick F2 24 39
+    19800 kick E2 24 39
+    19848 kick E2 24 39
+    19872 kick C2 24 39
+    19872 kick F2 24 39
+    19896 kick G2 24 39
+    19920 kick F2 24 39
+    19944 kick E2 24 39
+    19992 kick E2 24 39
+    20016 kick C2 24 39
+    20016 kick F2 24 39
+    20040 kick G2 24 39
+    20064 kick F2 24 39
+    20088 kick E2 24 39
+    20136 kick E2 24 39
+    20160 kick C2 24 39
+    20160 kick F2 24 39
+    20184 kick G2 24 39
+    20208 kick F2 24 39
+    20232 kick E2 24 39
+    20280 kick E2 24 39
+    20304 kick C2 24 39
+    20304 kick F2 24 39
+    20328 kick G2 24 39
+    20352 kick F2 24 39
+    20376 kick E2 24 39
+    20424 kick E2 24 39
+    20448 kick C2 24 39
+    20448 kick F2 24 39
+    20472 kick G2 24 39
+    20496 kick F2 24 39
+    20520 kick E2 24 39
+    20568 kick E2 24 39
+    20592 kick E2 24 39
+    20616 kick E2 24 39
+    20640 kick E2 24 39
+    20664 kick E2 24 39
+    20688 kick E2 24 39
+    20712 kick E2 24 39
+    20736 kick C2 24 39
+    20736 kick A#2 24 39
+    20736 kick C#3 24 39
+    20808 kick D2 24 39
+    20808 kick A#2 24 39
+    20856 kick D2 24 39
+    20880 kick C2 24 39
+    20880 kick A#2 24 39
+    20952 kick D2 24 39
+    20952 kick A#2 24 39
+    21000 kick D2 24 39
+    21024 kick C2 24 39
+    21024 kick A#2 24 39
+    21096 kick D2 24 39
+    21096 kick A#2 24 39
+    21144 kick D2 24 39
+    21168 kick C2 24 39
+    21168 kick A#2 24 39
+    21240 kick D2 24 39
+    21240 kick A#2 24 39
+    21288 kick D2 24 39
+    21312 kick C2 24 39
+    21312 kick A#2 24 39
+    21384 kick D2 24 39
+    21384 kick A#2 24 39
+    21432 kick D2 24 39
+    21456 kick C2 24 39
+    21456 kick A#2 24 39
+    21528 kick D2 24 39
+    21528 kick A#2 24 39
+    21576 kick D2 24 39
+    21600 kick C2 24 39
+    21600 kick A#2 24 39
+    21672 kick D2 24 39
+    21672 kick A#2 24 39
+    21720 kick D2 24 39
+    21744 kick C2 24 39
+    21744 kick A#2 24 39
+    21816 kick D2 24 39
+    21816 kick A#2 24 39
+    21864 kick D2 24 39
+    21888 kick C2 24 39
+    21888 kick A#2 24 39
+    21960 kick D2 24 39
+    21960 kick A#2 24 39
+    22008 kick D2 24 39
+    22032 kick C2 24 39
+    22032 kick A#2 24 39
+    22104 kick D2 24 39
+    22104 kick A#2 24 39
+    22152 kick D2 24 39
+    22176 kick C2 24 39
+    22176 kick A#2 24 39
+    22248 kick D2 24 39
+    22248 kick A#2 24 39
+    22296 kick D2 24 39
+    22320 kick C2 24 39
+    22320 kick A#2 24 39
+    22392 kick D2 24 39
+    22392 kick A#2 24 39
+    22440 kick D2 24 39
+    22464 kick C2 24 39
+    22464 kick A#2 24 39
+    22536 kick D2 24 39
+    22536 kick A#2 24 39
+    22584 kick D2 24 39
+    22608 kick C2 24 39
+    22608 kick A#2 24 39
+    22680 kick D2 24 39
+    22680 kick A#2 24 39
+    22728 kick D2 24 39
+    22752 kick C2 24 39
+    22752 kick A#2 24 39
+    22824 kick D2 24 39
+    22824 kick A#2 24 39
+    22872 kick D2 24 39
+    22896 kick C2 24 39
+    22896 kick A#2 24 39
+    22968 kick A#2 24 39
+    22968 kick D2 24 39
+    23016 kick D2 24 39
+    23040 kick C2 24 39
+    23040 kick F3 24 39
+    23040 kick C#3 24 39
+    23112 kick D2 24 39
+    23112 kick F3 24 39
+    23160 kick C2 24 39
+    23184 kick F3 24 39
+    23232 kick C2 24 39
+    23256 kick D2 24 39
+    23256 kick F3 24 39
+    23304 kick C2 24 39
+    23304 kick C#3 24 39
+    23328 kick F3 24 39
+    23376 kick C2 24 39
+    23400 kick D2 24 39
+    23400 kick F3 24 39
+    23448 kick C2 24 39
+    23472 kick F3 24 39
+    23520 kick C2 24 39
+    23544 kick D2 24 39
+    23544 kick F3 24 39
+    23592 kick C2 24 39
+    23592 kick C#3 24 39
+    23616 kick F3 24 39
+    23664 kick C2 24 39
+    23688 kick D2 24 39
+    23688 kick F3 24 39
+    23736 kick C2 24 39
+    23760 kick F3 24 39
+    23808 kick C2 24 39
+    23832 kick D2 24 39
+    23832 kick F3 24 39
+    23880 kick C2 24 39
+    23880 kick C#3 24 39
+    23904 kick F3 24 39
+    23952 kick C2 24 39
+    23976 kick D2 24 39
+    23976 kick F3 24 39
+    24024 kick C2 24 39
+    24048 kick D2 24 39
+    24048 kick F3 24 39
+    24096 kick C2 24 39
+    24120 kick D2 24 39
+    24120 kick F3 24 39
+    24168 kick C2 24 39
+    24168 kick C#3 24 39
+    24192 kick F3 24 39
+    24240 kick C2 24 39
+    24264 kick D2 24 39
+    24264 kick F3 24 39
+    24312 kick C2 24 39
+    24336 kick F3 24 39
+    24384 kick C2 24 39
+    24408 kick D2 24 39
+    24408 kick F3 24 39
+    24456 kick C2 24 39
+    24456 kick C#3 24 39
+    24480 kick F3 24 39
+    24528 kick C2 24 39
+    24552 kick D2 24 39
+    24552 kick F3 24 39
+    24600 kick C2 24 39
+    24624 kick F3 24 39
+    24672 kick C2 24 39
+    24696 kick D2 24 39
+    24696 kick F3 24 39
+    24744 kick C2 24 39
+    24744 kick C#3 24 39
+    24768 kick F3 24 39
+    24816 kick C2 24 39
+    24840 kick D2 24 39
+    24840 kick F3 24 39
+    24888 kick C2 24 39
+    24912 kick F3 24 39
+    24960 kick C2 24 39
+    24984 kick D2 24 39
+    24984 kick F3 24 39
+    25032 kick C2 24 39
+    25032 kick C#3 24 39
+    25056 kick F3 24 39
+    25104 kick C2 24 39
+    25128 kick F3 24 39
+    25128 kick D2 24 39
+    25176 kick C2 24 39
+    25200 kick D2 24 39
+    25224 kick D2 24 39
+    25248 kick D2 24 39
+    25272 kick D2 24 39
+    25296 kick D2 24 39
+    25320 kick D2 24 39
+    25344 kick C2 24 39
+    25344 kick C#3 24 39
+    25344 kick A#2 24 39
+    25416 kick D2 24 39
+    25416 kick A#2 24 39
+    25464 kick D2 24 39
+    25488 kick C2 24 39
+    25488 kick A#2 24 39
+    25560 kick D2 24 39
+    25560 kick A#2 24 39
+    25560 kick F1 24 39
+    25608 kick D2 24 39
+    25632 kick C2 24 39
+    25632 kick A#2 24 39
+    25704 kick D2 24 39
+    25704 kick A#2 24 39
+    25752 kick D2 24 39
+    25776 kick C2 24 39
+    25776 kick A#2 24 39
+    25848 kick D2 24 39
+    25848 kick A#2 24 39
+    25848 kick F1 24 39
+    25896 kick D2 24 39
+    25920 kick C2 24 39
+    25920 kick A#2 24 39
+    25992 kick D2 24 39
+    25992 kick A#2 24 39
+    26040 kick D2 24 39
+    26064 kick C2 24 39
+    26064 kick A#2 24 39
+    26136 kick D2 24 39
+    26136 kick A#2 24 39
+    26136 kick F1 24 39
+    26184 kick D2 24 39
+    26208 kick C2 24 39
+    26208 kick A#2 24 39
+    26280 kick D2 24 39
+    26280 kick A#2 24 39
+    26328 kick D2 24 39
+    26352 kick C2 24 39
+    26352 kick A#2 24 39
+    26424 kick D2 24 39
+    26424 kick A#2 24 39
+    26424 kick F1 24 39
+    26472 kick D2 24 39
+    26496 kick C2 24 39
+    26496 kick A#2 24 39
+    26568 kick D2 24 39
+    26568 kick A#2 24 39
+    26616 kick D2 24 39
+    26640 kick C2 24 39
+    26640 kick A#2 24 39
+    26712 kick D2 24 39
+    26712 kick A#2 24 39
+    26712 kick F1 24 39
+    26760 kick D2 24 39
+    26784 kick C2 24 39
+    26784 kick A#2 24 39
+    26856 kick D2 24 39
+    26856 kick A#2 24 39
+    26904 kick D2 24 39
+    26928 kick C2 24 39
+    26928 kick A#2 24 39
+    27000 kick D2 24 39
+    27000 kick A#2 24 39
+    27000 kick F1 24 39
+    27048 kick D2 24 39
+    27072 kick C2 24 39
+    27072 kick A#2 24 39
+    27144 kick D2 24 39
+    27144 kick A#2 24 39
+    27192 kick D2 24 39
+    27216 kick C2 24 39
+    27216 kick A#2 24 39
+    27288 kick D2 24 39
+    27288 kick A#2 24 39
+    27288 kick F1 24 39
+    27336 kick D2 24 39
+    27360 kick C2 24 39
+    27360 kick A#2 24 39
+    27432 kick D2 24 39
+    27432 kick A#2 24 39
+    27480 kick D2 24 39
+    27504 kick C2 24 39
+    27504 kick A#2 24 39
+    27576 kick D2 24 39
+    27576 kick A#2 24 39
+    27576 kick F1 24 39
+    27624 kick D2 24 39
+    27648 kick G1 24 39
+    27696 kick G1 24 39
+    27720 kick G1 24 39
+    27768 kick G1 24 39
+    27792 kick G1 24 39
+    27840 kick G1 24 39
+    27864 kick G1 24 39
+    27912 kick G1 24 39
+    27936 kick G1 24 39
+    27984 kick G1 24 39
+    28008 kick G1 24 39
+    28056 kick G1 24 39
+    28080 kick G1 24 39
+    28128 kick G1 24 39
+    28152 kick G1 24 39
+    28200 kick G1 24 39
+    28224 kick G1 24 39
+    28272 kick G1 24 39
+    28296 kick G1 24 39
+    28344 kick G1 24 39
+    28368 kick G1 24 39
+    28416 kick G1 24 39
+    28440 kick G1 24 39
+    28488 kick G1 24 39
+    28512 kick G1 24 39
+    28560 kick G1 24 39
+    28584 kick G1 24 39
+    28632 kick G1 24 39
+    28656 kick G1 24 39
+    28704 kick G1 24 39
+    28728 kick G1 24 39
+    28776 kick G1 24 39
+    28800 kick G1 24 39
+    28848 kick G1 24 39
+    28872 kick G1 24 39
+    28920 kick G1 24 39
+    28944 kick G1 24 39
+    28992 kick G1 24 39
+    29016 kick G1 24 39
+    29064 kick G1 24 39
+    29088 kick G1 24 39
+    29136 kick G1 24 39
+    29160 kick G1 24 39
+    29208 kick G1 24 39
+    29232 kick G1 24 39
+    29280 kick G1 24 39
+    29304 kick G1 24 39
+    29352 kick G1 24 39
+    29376 kick G1 24 39
+    29424 kick G1 24 39
+    29448 kick G1 24 39
+    29496 kick G1 24 39
+    29520 kick G1 24 39
+    29568 kick G1 24 39
+    29592 kick G1 24 39
+    29640 kick G1 24 39
+    29664 kick G1 24 39
+    29712 kick G1 24 39
+    29736 kick G1 24 39
+    29784 kick G1 24 39
+    29808 kick D2 24 39
+    29832 kick D2 24 39
+    29856 kick D2 24 39
+    29880 kick D2 24 39
+    29904 kick D2 24 39
+    29928 kick D2 24 39
+    29952 kick C2 24 39
+    29952 kick A#2 24 39
+    29952 kick C#3 24 39
+    30024 kick D2 24 39
+    30024 kick A#2 24 39
+    30072 kick D2 24 39
+    30096 kick C2 24 39
+    30096 kick A#2 24 39
+    30168 kick D2 24 39
+    30168 kick A#2 24 39
+    30216 kick D2 24 39
+    30240 kick C2 24 39
+    30240 kick A#2 24 39
+    30312 kick D2 24 39
+    30312 kick A#2 24 39
+    30360 kick D2 24 39
+    30384 kick C2 24 39
+    30384 kick A#2 24 39
+    30456 kick D2 24 39
+    30456 kick A#2 24 39
+    30504 kick D2 24 39
+    30528 kick C2 24 39
+    30528 kick A#2 24 39
+    30600 kick D2 24 39
+    30600 kick A#2 24 39
+    30648 kick D2 24 39
+    30672 kick C2 24 39
+    30672 kick A#2 24 39
+    30744 kick D2 24 39
+    30744 kick A#2 24 39
+    30792 kick D2 24 39
+    30816 kick C2 24 39
+    30816 kick A#2 24 39
+    30888 kick D2 24 39
+    30888 kick A#2 24 39
+    30936 kick D2 24 39
+    30960 kick C2 24 39
+    30960 kick A#2 24 39
+    31032 kick D2 24 39
+    31032 kick A#2 24 39
+    31080 kick D2 24 39
+    31104 kick C2 24 39
+    31104 kick A#2 24 39
+    31176 kick D2 24 39
+    31176 kick A#2 24 39
+    31224 kick D2 24 39
+    31248 kick C2 24 39
+    31248 kick A#2 24 39
+    31320 kick D2 24 39
+    31320 kick A#2 24 39
+    31368 kick D2 24 39
+    31392 kick C2 24 39
+    31392 kick A#2 24 39
+    31464 kick D2 24 39
+    31464 kick A#2 24 39
+    31512 kick D2 24 39
+    31536 kick C2 24 39
+    31536 kick A#2 24 39
+    31608 kick D2 24 39
+    31608 kick A#2 24 39
+    31656 kick D2 24 39
+    31680 kick C2 24 39
+    31680 kick A#2 24 39
+    31752 kick D2 24 39
+    31752 kick A#2 24 39
+    31800 kick D2 24 39
+    31824 kick C2 24 39
+    31824 kick A#2 24 39
+    31896 kick D2 24 39
+    31896 kick A#2 24 39
+    31944 kick D2 24 39
+    31968 kick C2 24 39
+    31968 kick A#2 24 39
+    32040 kick D2 24 39
+    32040 kick A#2 24 39
+    32088 kick D2 24 39
+    32112 kick C2 24 39
+    32112 kick A#2 24 39
+    32184 kick D2 24 39
+    32184 kick A#2 24 39
+    32232 kick D2 24 39
+    32256 kick C2 24 39
+    32256 kick A#2 24 39
+    32256 kick C#3 24 39
+    32328 kick D2 24 39
+    32328 kick A#2 24 39
+    32376 kick D2 24 39
+    32400 kick C2 24 39
+    32400 kick A#2 24 39
+    32472 kick A#2 24 39
+    32472 kick D2 24 39
+    32520 kick D2 24 39
+    32544 kick A#2 24 39
+    32544 kick C2 24 39
+    32616 kick A#2 24 39
+    32616 kick D2 24 39
+    32664 kick D2 24 39
+    32688 kick A#2 24 39
+    32688 kick C2 24 39
+    32760 kick A#2 24 39
+    32760 kick D2 24 39
+    32808 kick D2 24 39
+    32832 kick C2 24 39
+    32832 kick A#2 24 39
+    32904 kick D2 24 39
+    32904 kick A#2 24 39
+    32952 kick D2 24 39
+    32976 kick C2 24 39
+    32976 kick A#2 24 39
+    33048 kick D2 24 39
+    33048 kick A#2 24 39
+    33096 kick D2 24 39
+    33120 kick C2 24 39
+    33120 kick A#2 24 39
+    33192 kick D2 24 39
+    33192 kick A#2 24 39
+    33240 kick D2 24 39
+    33264 kick C2 24 39
+    33264 kick A#2 24 39
+    33336 kick D2 24 39
+    33336 kick A#2 24 39
+    33384 kick D2 24 39
+    33408 kick C2 24 39
+    33408 kick A#2 24 39
+    33480 kick D2 24 39
+    33480 kick A#2 24 39
+    33528 kick D2 24 39
+    33552 kick C2 24 39
+    33552 kick A#2 24 39
+    33624 kick D2 24 39
+    33624 kick A#2 24 39
+    33672 kick D2 24 39
+    33696 kick C2 24 39
+    33696 kick A#2 24 39
+    33768 kick A#2 24 39
+    33768 kick D2 24 39
+    33816 kick D2 24 39
+    33840 kick A#2 24 39
+    33840 kick C2 24 39
+    33912 kick A#2 24 39
+    33912 kick D2 24 39
+    33960 kick D2 24 39
+    33984 kick A#2 24 39
+    33984 kick C2 24 39
+    34056 kick A#2 24 39
+    34056 kick D2 24 39
+    34104 kick D2 24 39
+    34128 kick C2 24 39
+    34128 kick A#2 24 39
+    34200 kick A#2 24 39
+    34200 kick D2 24 39
+    34248 kick D2 24 39
+    34272 kick A#2 24 39
+    34272 kick C2 24 39
+    34344 kick D2 24 39
+    34344 kick A#2 24 39
+    34392 kick D2 24 39
+    34416 kick C2 24 39
+    34416 kick A#2 24 39
+    34488 kick D2 24 39
+    34488 kick A#2 24 39
+    34536 kick D2 24 39
+    34560 kick C2 24 39
+    34560 kick C#3 24 39
+    34560 kick A#2 24 39
+    34632 kick D2 24 39
+    34632 kick A#2 24 39
+    34680 kick D2 24 39
+    34704 kick C2 24 39
+    34704 kick A#2 24 39
+    34776 kick D2 24 39
+    34776 kick A#2 24 39
+    34824 kick D2 24 39
+    34848 kick C2 24 39
+    34848 kick A#2 24 39
+    34920 kick D2 24 39
+    34920 kick A#2 24 39
+    34968 kick D2 24 39
+    34992 kick C2 24 39
+    34992 kick A#2 24 39
+    35064 kick D2 24 39
+    35064 kick A#2 24 39
+    35112 kick D2 24 39
+    35136 kick C2 24 39
+    35136 kick A#2 24 39
+    35208 kick D2 24 39
+    35208 kick A#2 24 39
+    35256 kick D2 24 39
+    35280 kick C2 24 39
+    35280 kick A#2 24 39
+    35352 kick D2 24 39
+    35352 kick A#2 24 39
+    35400 kick D2 24 39
+    35424 kick C2 24 39
+    35424 kick A#2 24 39
+    35496 kick D2 24 39
+    35496 kick A#2 24 39
+    35544 kick D2 24 39
+    35568 kick C2 24 39
+    35568 kick A#2 24 39
+    35640 kick D2 24 39
+    35640 kick A#2 24 39
+    35688 kick D2 24 39
+    35712 kick C2 24 39
+    35712 kick A#2 24 39
+    35784 kick D2 24 39
+    35784 kick A#2 24 39
+    35832 kick D2 24 39
+    35856 kick C2 24 39
+    35856 kick A#2 24 39
+    35928 kick D2 24 39
+    35928 kick A#2 24 39
+    35976 kick D2 24 39
+    36000 kick C2 24 39
+    36000 kick A#2 24 39
+    36072 kick D2 24 39
+    36072 kick A#2 24 39
+    36120 kick D2 24 39
+    36144 kick C2 24 39
+    36144 kick A#2 24 39
+    36216 kick D2 24 39
+    36216 kick A#2 24 39
+    36264 kick D2 24 39
+    36288 kick C2 24 39
+    36288 kick A#2 24 39
+    36360 kick D2 24 39
+    36360 kick A#2 24 39
+    36408 kick D2 24 39
+    36432 kick C2 24 39
+    36432 kick A#2 24 39
+    36504 kick D2 24 39
+    36504 kick A#2 24 39
+    36552 kick D2 24 39
+    36576 kick C2 24 39
+    36576 kick A#2 24 39
+    36648 kick D2 24 39
+    36648 kick A#2 24 39
+    36696 kick D2 24 39
+    36720 kick C2 24 39
+    36720 kick A#2 24 39
+    36792 kick A#2 24 39
+    36792 kick D2 24 39
+    36840 kick D2 24 39
+    1128 guitar1 D2 24 20
+    1128 guitar1 A1 24 20
+    1128 guitar1 D1 24 20
+    1152 guitar1 D2 24 20
+    1152 guitar1 A1 24 20
+    1152 guitar1 D1 24 20
+    1176 guitar1 D2 24 20
+    1176 guitar1 A1 24 20
+    1176 guitar1 D1 24 20
+    1200 guitar1 D2 24 20
+    1200 guitar1 A1 24 20
+    1200 guitar1 D1 24 20
+    1224 guitar1 D2 24 20
+    1224 guitar1 A1 24 20
+    1224 guitar1 D1 24 20
+    1272 guitar1 A1 24 20
+    1272 guitar1 D2 24 20
+    1272 guitar1 D1 24 20
+    1296 guitar1 A1 24 20
+    1296 guitar1 D2 24 20
+    1296 guitar1 D1 24 20
+    1320 guitar1 A1 24 20
+    1320 guitar1 D2 24 20
+    1320 guitar1 D1 24 20
+    1344 guitar1 A1 24 20
+    1344 guitar1 D2 24 20
+    1344 guitar1 D1 24 20
+    1368 guitar1 A1 24 20
+    1368 guitar1 D2 24 20
+    1368 guitar1 D1 24 20
+    1416 guitar1 D2 24 20
+    1416 guitar1 A1 24 20
+    1416 guitar1 D1 24 20
+    1440 guitar1 D2 24 20
+    1440 guitar1 A1 24 20
+    1440 guitar1 D1 24 20
+    1464 guitar1 D2 24 20
+    1464 guitar1 A1 24 20
+    1464 guitar1 D1 24 20
+    1488 guitar1 D2 24 20
+    1488 guitar1 A1 24 20
+    1488 guitar1 D1 24 20
+    1512 guitar1 D2 24 20
+    1512 guitar1 A1 24 20
+    1512 guitar1 D1 24 20
+    1560 guitar1 A1 24 20
+    1560 guitar1 D2 24 20
+    1560 guitar1 D1 24 20
+    1584 guitar1 A1 24 20
+    1584 guitar1 D2 24 20
+    1584 guitar1 D1 24 20
+    1608 guitar1 A1 24 20
+    1608 guitar1 D2 24 20
+    1608 guitar1 D1 24 20
+    1632 guitar1 A1 24 20
+    1632 guitar1 D2 24 20
+    1632 guitar1 D1 24 20
+    1656 guitar1 A1 24 20
+    1656 guitar1 D2 24 20
+    1656 guitar1 D1 24 20
+    1704 guitar1 A1 24 20
+    1704 guitar1 D2 24 20
+    1704 guitar1 D1 24 20
+    1728 guitar1 A1 24 20
+    1728 guitar1 D2 24 20
+    1728 guitar1 D1 24 20
+    1752 guitar1 A1 24 20
+    1752 guitar1 D2 24 20
+    1752 guitar1 D1 24 20
+    1776 guitar1 A1 24 20
+    1776 guitar1 D2 24 20
+    1776 guitar1 D1 24 20
+    1800 guitar1 A1 24 20
+    1800 guitar1 D2 24 20
+    1800 guitar1 D1 24 20
+    1848 guitar1 A1 24 20
+    1848 guitar1 D2 24 20
+    1848 guitar1 D1 24 20
+    1872 guitar1 A1 24 20
+    1872 guitar1 D2 24 20
+    1872 guitar1 D1 24 20
+    1896 guitar1 A1 24 20
+    1896 guitar1 D2 24 20
+    1896 guitar1 D1 24 20
+    1920 guitar1 A1 24 20
+    1920 guitar1 D2 24 20
+    1920 guitar1 D1 24 20
+    1944 guitar1 A1 24 20
+    1944 guitar1 D2 24 20
+    1944 guitar1 D1 24 20
+    1992 guitar1 A1 24 20
+    1992 guitar1 D2 24 20
+    1992 guitar1 D1 24 20
+    2016 guitar1 A1 24 20
+    2016 guitar1 D2 24 20
+    2016 guitar1 D1 24 20
+    2040 guitar1 A1 24 20
+    2040 guitar1 D2 24 20
+    2040 guitar1 D1 24 20
+    2064 guitar1 A1 24 20
+    2064 guitar1 D2 24 20
+    2064 guitar1 D1 24 20
+    2088 guitar1 A1 24 20
+    2088 guitar1 D2 24 20
+    2088 guitar1 D1 24 20
+    2136 guitar1 A1 24 20
+    2136 guitar1 D2 24 20
+    2136 guitar1 D1 24 20
+    2160 guitar1 A1 24 20
+    2160 guitar1 D2 24 20
+    2160 guitar1 D1 24 20
+    2184 guitar1 A1 24 20
+    2184 guitar1 D2 24 20
+    2184 guitar1 D1 24 20
+    2208 guitar1 A1 24 20
+    2208 guitar1 D2 24 20
+    2208 guitar1 D1 24 20
+    2232 guitar1 A1 24 20
+    2232 guitar1 D2 24 20
+    2232 guitar1 D1 24 20
+    2280 guitar1 D2 24 20
+    2280 guitar1 D1 24 20
+    2280 guitar1 A1 24 20
+    2784 guitar D2 24 20
+    2784 guitar A1 24 20
+    2784 guitar D1 24 20
+    2808 guitar F2 48 20
+    2808 guitar C2 48 20
+    2808 guitar F1 48 20
+    2856 guitar D2 36 20
+    2856 guitar A1 36 20
+    2856 guitar D1 36 20
+    3360 guitar D2 24 20
+    3360 guitar A1 24 20
+    3360 guitar D1 24 20
+    3384 guitar F2 48 20
+    3384 guitar C2 48 20
+    3384 guitar F1 48 20
+    3432 guitar D2 36 20
+    3432 guitar A1 36 20
+    3432 guitar D1 36 20
+    3936 guitar D1 24 20
+    3936 guitar A1 24 20
+    3936 guitar D2 24 20
+    3960 guitar F1 48 20
+    3960 guitar C2 48 20
+    3960 guitar F2 48 20
+    4008 guitar D1 36 20
+    4008 guitar A1 36 20
+    4008 guitar D2 36 20
+    4512 guitar D2 24 20
+    4512 guitar A1 24 20
+    4512 guitar D1 24 20
+    4536 guitar F2 48 20
+    4536 guitar C2 48 20
+    4536 guitar F1 48 20
+    4584 guitar D2 36 20
+    4584 guitar A1 36 20
+    4584 guitar D1 36 20
+    4656 guitar D2 24 20
+    4656 guitar A1 24 20
+    4656 guitar D1 24 20
+    4680 guitar G#2 48 20
+    4680 guitar D#2 48 20
+    4680 guitar G#1 48 20
+    4728 guitar D2 24 20
+    4728 guitar A1 24 20
+    4728 guitar D1 24 20
+    4752 guitar G#1 48 20
+    4752 guitar D#2 48 20
+    4752 guitar G#2 48 20
+    4800 guitar D2 36 20
+    4800 guitar A1 36 20
+    4800 guitar D1 36 20
+    4872 guitar D2 24 20
+    4872 guitar D1 24 20
+    4872 guitar A1 24 20
+    4896 guitar G#2 48 20
+    4896 guitar G#1 48 20
+    4896 guitar D#2 48 20
+    4944 guitar D1 24 20
+    4944 guitar A1 24 20
+    4968 guitar G#2 48 20
+    4968 guitar G#1 48 20
+    4968 guitar D#2 48 20
+    5016 guitar D2 36 20
+    5016 guitar D1 36 20
+    5016 guitar A1 36 20
+    5088 guitar D2 24 20
+    5088 guitar A1 24 20
+    5088 guitar D1 24 20
+    5112 guitar F2 48 20
+    5112 guitar C2 48 20
+    5112 guitar F1 48 20
+    5160 guitar D2 36 20
+    5160 guitar A1 36 20
+    5160 guitar D1 36 20
+    5232 guitar D2 24 20
+    5232 guitar A1 24 20
+    5232 guitar D1 24 20
+    5256 guitar G#2 48 20
+    5256 guitar D#2 48 20
+    5256 guitar G#1 48 20
+    5304 guitar D2 24 20
+    5304 guitar A1 24 20
+    5304 guitar D1 24 20
+    5328 guitar D#2 48 20
+    5328 guitar G#1 48 20
+    5328 guitar G#2 48 20
+    5376 guitar D2 36 20
+    5376 guitar A1 36 20
+    5376 guitar D1 36 20
+    5448 guitar D1 24 20
+    5448 guitar A1 24 20
+    5448 guitar D2 24 20
+    5472 guitar G#1 48 20
+    5472 guitar D#2 48 20
+    5472 guitar G#2 48 20
+    5520 guitar D1 24 20
+    5520 guitar A1 24 20
+    5520 guitar D2 24 20
+    5544 guitar G#1 48 20
+    5544 guitar D#2 48 20
+    5544 guitar G#2 48 20
+    5592 guitar D1 36 20
+    5592 guitar A1 36 20
+    5592 guitar D2 36 20
+    5664 guitar D1 24 20
+    5664 guitar D2 24 20
+    5664 guitar A1 24 20
+    5688 guitar F1 48 20
+    5688 guitar C2 48 20
+    5688 guitar F2 48 20
+    5736 guitar D1 36 20
+    5736 guitar A1 36 20
+    5736 guitar D2 36 20
+    5808 guitar D1 24 20
+    5808 guitar A1 24 20
+    5808 guitar D2 24 20
+    5832 guitar G#1 48 20
+    5832 guitar D#2 48 20
+    5832 guitar G#2 48 20
+    5880 guitar D1 24 20
+    5880 guitar A1 24 20
+    5880 guitar D2 24 20
+    5904 guitar G#1 48 20
+    5904 guitar D#2 48 20
+    5904 guitar G#2 48 20
+    5952 guitar D1 36 20
+    5952 guitar A1 36 20
+    5952 guitar D2 36 20
+    6024 guitar D1 24 20
+    6024 guitar A1 24 20
+    6024 guitar D2 24 20
+    6048 guitar G#1 48 20
+    6048 guitar D#2 48 20
+    6048 guitar G#2 48 20
+    6096 guitar D1 24 20
+    6096 guitar A1 24 20
+    6096 guitar D2 24 20
+    6120 guitar G#1 48 20
+    6120 guitar D#2 48 20
+    6120 guitar G#2 48 20
+    6168 guitar D1 36 20
+    6168 guitar D2 36 20
+    6168 guitar A1 24 20
+    6240 guitar D1 24 20
+    6240 guitar A1 24 20
+    6240 guitar D2 24 20
+    6264 guitar F1 48 20
+    6264 guitar C2 48 20
+    6264 guitar F2 48 20
+    6312 guitar D1 36 20
+    6312 guitar A1 36 20
+    6312 guitar D2 36 20
+    6384 guitar D1 24 20
+    6384 guitar A1 24 20
+    6384 guitar D2 24 20
+    6408 guitar G#1 48 20
+    6408 guitar D#2 48 20
+    6408 guitar G#2 48 20
+    6456 guitar D1 24 20
+    6456 guitar A1 24 20
+    6456 guitar D2 24 20
+    6480 guitar G#1 48 20
+    6480 guitar D#2 48 20
+    6480 guitar G#2 48 20
+    6528 guitar D1 36 20
+    6528 guitar A1 36 20
+    6528 guitar D2 36 20
+    6600 guitar D2 24 20
+    6600 guitar A1 24 20
+    6600 guitar D1 24 20
+    6624 guitar G#2 48 20
+    6624 guitar D#2 48 20
+    6624 guitar G#1 48 20
+    6672 guitar D2 24 20
+    6672 guitar A1 24 20
+    6672 guitar D1 24 20
+    6696 guitar G#2 48 20
+    6696 guitar D#2 48 20
+    6696 guitar G#1 48 20
+    6744 guitar D2 36 20
+    6744 guitar A1 36 20
+    6744 guitar D1 36 20
+    6816 guitar A1 24 20
+    6816 guitar D2 24 20
+    6816 guitar D1 24 20
+    6840 guitar F2 48 20
+    6840 guitar F1 48 20
+    6840 guitar C2 48 20
+    6888 guitar D2 36 20
+    6888 guitar D1 36 20
+    6888 guitar A1 36 20
+    9264 guitar D2 24 20
+    9264 guitar A1 24 20
+    9264 guitar D1 24 20
+    9288 guitar D2 24 20
+    9288 guitar A1 24 20
+    9288 guitar D1 24 20
+    9312 guitar D2 24 20
+    9312 guitar A1 24 20
+    9312 guitar D1 24 20
+    9336 guitar D2 24 20
+    9336 guitar A1 24 20
+    9336 guitar D1 24 20
+    9360 guitar D2 24 20
+    9360 guitar A1 24 20
+    9360 guitar D1 24 20
+    9408 guitar D2 24 20
+    9408 guitar A1 24 20
+    9408 guitar D1 24 20
+    9480 guitar D2 24 20
+    9480 guitar A1 24 20
+    9480 guitar D1 24 20
+    9504 guitar D2 24 20
+    9504 guitar A1 24 20
+    9504 guitar D1 24 20
+    9528 guitar D2 24 20
+    9528 guitar A1 24 20
+    9528 guitar D1 24 20
+    9552 guitar D2 24 20
+    9552 guitar A1 24 20
+    9552 guitar D1 24 20
+    9576 guitar D2 24 20
+    9576 guitar A1 24 20
+    9576 guitar D1 24 20
+    9624 guitar D2 24 20
+    9624 guitar A1 24 20
+    9624 guitar D1 24 20
+    9696 guitar D2 24 20
+    9696 guitar A1 24 20
+    9696 guitar D1 24 20
+    9720 guitar D2 24 20
+    9720 guitar A1 24 20
+    9720 guitar D1 24 20
+    9768 guitar D2 24 20
+    9768 guitar A1 24 20
+    9768 guitar D1 24 20
+    9840 guitar D2 24 20
+    9840 guitar A1 24 20
+    9840 guitar D1 24 20
+    9864 guitar D2 24 20
+    9864 guitar A1 24 20
+    9864 guitar D1 24 20
+    9888 guitar D2 24 20
+    9888 guitar A1 24 20
+    9888 guitar D1 24 20
+    9912 guitar D2 24 20
+    9912 guitar A1 24 20
+    9912 guitar D1 24 20
+    9936 guitar D2 24 20
+    9936 guitar A1 24 20
+    9936 guitar D1 24 20
+    9984 guitar A1 24 20
+    9984 guitar D2 24 20
+    9984 guitar D1 24 20
+    10056 guitar D1 24 20
+    10056 guitar A1 24 20
+    10056 guitar D2 24 20
+    10080 guitar D1 24 20
+    10080 guitar A1 24 20
+    10080 guitar D2 24 20
+    10104 guitar D1 24 20
+    10104 guitar A1 24 20
+    10104 guitar D2 24 20
+    10128 guitar D1 24 20
+    10128 guitar A1 24 20
+    10128 guitar D2 24 20
+    10152 guitar D1 24 20
+    10152 guitar A1 24 20
+    10152 guitar D2 24 20
+    10200 guitar D2 24 20
+    10200 guitar A1 24 20
+    10200 guitar D1 24 20
+    10272 guitar D1 24 20
+    10272 guitar A1 24 20
+    10272 guitar D2 24 20
+    10296 guitar D1 24 20
+    10296 guitar A1 24 20
+    10296 guitar D2 24 20
+    10344 guitar D1 24 20
+    10344 guitar A1 24 20
+    10344 guitar D2 24 20
+    10416 guitar D2 24 20
+    10416 guitar A1 24 20
+    10416 guitar D1 24 20
+    10440 guitar D2 24 20
+    10440 guitar A1 24 20
+    10440 guitar D1 24 20
+    10464 guitar D2 24 20
+    10464 guitar A1 24 20
+    10464 guitar D1 24 20
+    10488 guitar D2 24 20
+    10488 guitar A1 24 20
+    10488 guitar D1 24 20
+    10512 guitar D2 24 20
+    10512 guitar A1 24 20
+    10512 guitar D1 24 20
+    10560 guitar D2 24 20
+    10560 guitar A1 24 20
+    10560 guitar D1 24 20
+    10632 guitar D2 24 20
+    10632 guitar A1 24 20
+    10632 guitar D1 24 20
+    10656 guitar D2 24 20
+    10656 guitar A1 24 20
+    10656 guitar D1 24 20
+    10680 guitar D2 24 20
+    10680 guitar A1 24 20
+    10680 guitar D1 24 20
+    10704 guitar D2 24 20
+    10704 guitar A1 24 20
+    10704 guitar D1 24 20
+    10728 guitar D2 24 20
+    10728 guitar A1 24 20
+    10728 guitar D1 24 20
+    10776 guitar D2 24 20
+    10776 guitar A1 24 20
+    10776 guitar D1 24 20
+    10848 guitar D2 24 20
+    10848 guitar A1 24 20
+    10848 guitar D1 24 20
+    10872 guitar D2 24 20
+    10872 guitar A1 24 20
+    10872 guitar D1 24 20
+    10920 guitar D2 24 20
+    10920 guitar A1 24 20
+    10920 guitar D1 24 20
+    10992 guitar D2 24 20
+    10992 guitar A1 24 20
+    10992 guitar D1 24 20
+    11016 guitar D2 24 20
+    11016 guitar A1 24 20
+    11016 guitar D1 24 20
+    11040 guitar D2 24 20
+    11040 guitar A1 24 20
+    11040 guitar D1 24 20
+    11064 guitar D2 24 20
+    11064 guitar A1 24 20
+    11064 guitar D1 24 20
+    11088 guitar D2 24 20
+    11088 guitar D2 24 20
+    11088 guitar A1 24 20
+    11088 guitar D1 24 20
+    11136 guitar D2 24 20
+    11136 guitar A1 24 20
+    11136 guitar D1 24 20
+    11208 guitar D2 24 20
+    11208 guitar A1 24 20
+    11208 guitar D1 24 20
+    11232 guitar D2 24 20
+    11232 guitar A1 24 20
+    11232 guitar D1 24 20
+    11256 guitar D2 24 20
+    11256 guitar A1 24 20
+    11256 guitar D1 24 20
+    11280 guitar D2 24 20
+    11280 guitar A1 24 20
+    11280 guitar D1 24 20
+    11304 guitar D2 24 20
+    11304 guitar A1 24 20
+    11304 guitar D1 24 20
+    11352 guitar D2 24 20
+    11352 guitar A1 24 20
+    11352 guitar D1 24 20
+    11424 guitar D2 24 20
+    11424 guitar A1 24 20
+    11424 guitar D1 24 20
+    11448 guitar D2 24 20
+    11448 guitar A1 24 20
+    11448 guitar D1 24 20
+    11496 guitar D2 24 20
+    11496 guitar A1 24 20
+    11496 guitar D1 24 20
+    11520 guitar A2 48 20
+    11520 guitar D2 48 20
+    11520 guitar D3 48 20
+    11544 guitar D3 48 20
+    11544 guitar A2 48 20
+    11544 guitar D2 48 20
+    11568 guitar D3 48 20
+    11568 guitar A2 48 20
+    11568 guitar D2 48 20
+    11592 guitar D3 48 20
+    11592 guitar A2 48 20
+    11592 guitar D2 48 20
+    11616 guitar D3 48 20
+    11616 guitar A2 48 20
+    11616 guitar D2 48 20
+    11640 guitar D3 48 20
+    11640 guitar A2 48 20
+    11640 guitar D2 48 20
+    11664 guitar D3 48 20
+    11664 guitar A2 48 20
+    11664 guitar D2 48 20
+    11688 guitar D3 48 20
+    11688 guitar A2 48 20
+    11688 guitar D2 48 20
+    11712 guitar D3 48 20
+    11712 guitar A2 48 20
+    11712 guitar D2 48 20
+    11736 guitar D3 48 20
+    11736 guitar A2 48 20
+    11736 guitar D2 48 20
+    11760 guitar D3 24 20
+    11760 guitar A2 24 20
+    11760 guitar D2 24 20
+    11784 guitar C#3 24 20
+    11784 guitar C#2 48 20
+    11784 guitar G#2 48 20
+    11784 guitar C#3 48 20
+    11808 guitar C#3 48 20
+    11808 guitar G#2 48 20
+    11808 guitar C#2 48 20
+    11832 guitar C#3 48 20
+    11832 guitar G#2 48 20
+    11832 guitar C#2 48 20
+    11856 guitar C#3 48 20
+    11856 guitar G#2 48 20
+    11856 guitar C#2 48 20
+    11880 guitar C#3 48 20
+    11880 guitar G#2 48 20
+    11880 guitar C#2 48 20
+    11904 guitar C#3 48 20
+    11904 guitar G#2 48 20
+    11904 guitar C#2 48 20
+    11928 guitar C#3 48 20
+    11928 guitar G#2 48 20
+    11928 guitar C#2 48 20
+    11952 guitar C#3 48 20
+    11952 guitar G#2 48 20
+    11952 guitar C#2 24 20
+    11952 guitar C#2 48 20
+    11976 guitar C#3 48 20
+    11976 guitar G#2 48 20
+    11976 guitar C#2 48 20
+    12000 guitar C#3 48 20
+    12000 guitar G#2 48 20
+    12000 guitar C#2 48 20
+    12024 guitar C#3 48 20
+    12024 guitar G#2 48 20
+    12024 guitar C#2 48 20
+    12048 guitar C#3 24 20
+    12048 guitar G#2 24 20
+    12048 guitar C#2 24 20
+    12072 guitar C3 48 20
+    12072 guitar G2 48 20
+    12072 guitar C2 48 20
+    12096 guitar C3 48 20
+    12096 guitar G2 48 20
+    12096 guitar C2 48 20
+    12120 guitar C3 48 20
+    12120 guitar G2 48 20
+    12120 guitar C2 48 20
+    12144 guitar C3 48 20
+    12144 guitar G2 48 20
+    12144 guitar C2 48 20
+    12168 guitar C3 48 20
+    12168 guitar G2 48 20
+    12168 guitar C2 48 20
+    12192 guitar C3 48 20
+    12192 guitar G2 48 20
+    12192 guitar C2 48 20
+    12216 guitar C3 48 20
+    12216 guitar G2 48 20
+    12216 guitar C2 48 20
+    12240 guitar C3 48 20
+    12240 guitar G2 48 20
+    12240 guitar C2 48 20
+    12264 guitar C3 48 20
+    12264 guitar G2 48 20
+    12264 guitar C2 48 20
+    12288 guitar C3 48 20
+    12288 guitar G2 48 20
+    12288 guitar C2 48 20
+    12312 guitar C3 48 20
+    12312 guitar G2 48 20
+    12312 guitar C2 48 20
+    12336 guitar C3 24 20
+    12336 guitar G2 24 20
+    12336 guitar C2 24 20
+    12360 guitar B1 48 20
+    12360 guitar F#2 48 20
+    12360 guitar B2 48 20
+    12384 guitar B2 48 20
+    12384 guitar F#2 48 20
+    12384 guitar B1 48 20
+    12408 guitar B2 48 20
+    12408 guitar F#2 48 20
+    12408 guitar B1 48 20
+    12432 guitar B2 48 20
+    12432 guitar F#2 48 20
+    12432 guitar B1 48 20
+    12456 guitar B2 48 20
+    12456 guitar F#2 48 20
+    12456 guitar B1 48 20
+    12480 guitar B2 48 20
+    12480 guitar F#2 48 20
+    12480 guitar B1 48 20
+    12504 guitar B2 24 20
+    12504 guitar F#2 24 20
+    12504 guitar B1 24 20
+    12528 guitar B2 48 20
+    12528 guitar F#2 48 20
+    12528 guitar B1 48 20
+    12576 guitar C3 24 20
+    12576 guitar G2 24 20
+    12576 guitar C2 24 20
+    12600 guitar C#3 48 20
+    12600 guitar G#2 48 20
+    12600 guitar C#2 48 20
+    12648 guitar D3 48 20
+    12648 guitar A2 48 20
+    12648 guitar D2 48 20
+    12672 guitar D2 48 20
+    12672 guitar A2 48 20
+    12672 guitar D3 48 20
+    12696 guitar D2 48 20
+    12696 guitar A2 48 20
+    12696 guitar D3 48 20
+    12720 guitar D2 72 20
+    12720 guitar A2 48 20
+    12720 guitar D3 48 20
+    12744 guitar A2 48 20
+    12744 guitar D3 48 20
+    12768 guitar D2 48 20
+    12768 guitar A2 48 20
+    12768 guitar D3 48 20
+    12792 guitar D2 48 20
+    12792 guitar A2 48 20
+    12792 guitar D3 48 20
+    12816 guitar D2 48 20
+    12816 guitar A2 48 20
+    12816 guitar D3 48 20
+    12840 guitar D2 48 20
+    12840 guitar A2 48 20
+    12840 guitar D3 48 20
+    12864 guitar D2 48 20
+    12864 guitar A2 48 20
+    12864 guitar D3 48 20
+    12888 guitar D2 48 20
+    12888 guitar A2 48 20
+    12888 guitar D3 48 20
+    12912 guitar D2 24 20
+    12912 guitar A2 24 20
+    12912 guitar D3 24 20
+    12936 guitar C#2 48 20
+    12936 guitar G#2 48 20
+    12936 guitar C#3 48 20
+    12960 guitar C#2 48 20
+    12960 guitar G#2 48 20
+    12960 guitar C#3 48 20
+    12984 guitar C#2 48 20
+    12984 guitar G#2 48 20
+    12984 guitar C#3 48 20
+    13008 guitar C#2 48 20
+    13008 guitar G#2 48 20
+    13008 guitar C#3 48 20
+    13032 guitar C#2 48 20
+    13032 guitar G#2 48 20
+    13032 guitar C#3 48 20
+    13056 guitar C#2 48 20
+    13056 guitar G#2 48 20
+    13056 guitar C#3 48 20
+    13080 guitar C#2 48 20
+    13080 guitar G#2 48 20
+    13080 guitar C#3 48 20
+    13104 guitar C#2 48 20
+    13104 guitar G#2 48 20
+    13104 guitar C#3 48 20
+    13128 guitar C#2 48 20
+    13128 guitar G#2 48 20
+    13128 guitar C#3 48 20
+    13152 guitar C#2 48 20
+    13152 guitar G#2 48 20
+    13152 guitar C#3 48 20
+    13176 guitar C#2 48 20
+    13176 guitar G#2 48 20
+    13176 guitar C#3 48 20
+    13200 guitar C#2 24 20
+    13200 guitar G#2 24 20
+    13200 guitar C#3 24 20
+    13224 guitar G2 48 20
+    13224 guitar C2 48 20
+    13224 guitar C3 48 20
+    13248 guitar C2 48 20
+    13248 guitar G2 48 20
+    13248 guitar C3 48 20
+    13272 guitar C2 48 20
+    13272 guitar G2 48 20
+    13272 guitar C3 48 20
+    13296 guitar C2 48 20
+    13296 guitar G2 48 20
+    13296 guitar C3 48 20
+    13320 guitar C2 48 20
+    13320 guitar G2 48 20
+    13320 guitar C3 48 20
+    13344 guitar C2 48 20
+    13344 guitar G2 48 20
+    13344 guitar C3 48 20
+    13368 guitar C2 48 20
+    13368 guitar G2 48 20
+    13368 guitar C3 48 20
+    13392 guitar C2 48 20
+    13392 guitar G2 48 20
+    13392 guitar C3 48 20
+    13416 guitar C2 48 20
+    13416 guitar G2 48 20
+    13416 guitar C3 48 20
+    13440 guitar C2 48 20
+    13440 guitar G2 48 20
+    13440 guitar C3 48 20
+    13464 guitar C2 48 20
+    13464 guitar G2 48 20
+    13464 guitar C3 48 20
+    13488 guitar C2 24 20
+    13488 guitar G2 24 20
+    13488 guitar C3 24 20
+    13512 guitar B1 48 20
+    13512 guitar F#2 24 20
+    13512 guitar B2 24 20
+    13512 guitar F#2 48 20
+    13512 guitar B2 48 20
+    13536 guitar F#2 48 20
+    13536 guitar B2 48 20
+    13536 guitar B1 48 20
+    13560 guitar F#2 48 20
+    13560 guitar B2 48 20
+    13560 guitar B1 48 20
+    13584 guitar F#2 48 20
+    13584 guitar B2 48 20
+    13584 guitar B1 48 20
+    13608 guitar F#2 48 20
+    13608 guitar B2 48 20
+    13608 guitar B1 48 20
+    13632 guitar F#2 48 20
+    13632 guitar B2 48 20
+    13632 guitar B1 48 20
+    13656 guitar F#2 24 20
+    13656 guitar B2 24 20
+    13656 guitar B1 24 20
+    13680 guitar B1 24 20
+    13680 guitar F#2 24 20
+    13680 guitar B2 24 20
+    13704 guitar B1 24 20
+    13704 guitar F#2 24 20
+    13704 guitar B2 24 20
+    13728 guitar B1 24 20
+    13728 guitar F#2 24 20
+    13728 guitar B2 24 20
+    13752 guitar B1 24 20
+    13752 guitar F#2 24 20
+    13752 guitar B2 24 20
+    13776 guitar B1 24 20
+    13776 guitar F#2 24 20
+    13776 guitar B2 24 20
+    13800 guitar B1 24 20
+    13800 guitar F#2 24 20
+    13800 guitar B2 24 20
+    13872 guitar D1 24 20
+    13872 guitar D2 24 20
+    13872 guitar A1 24 20
+    13896 guitar G#1 48 20
+    13896 guitar G#2 48 20
+    13896 guitar D#2 48 20
+    13944 guitar D1 24 20
+    13944 guitar D2 24 20
+    13944 guitar A1 24 20
+    13968 guitar G#1 48 20
+    13968 guitar G#2 48 20
+    13968 guitar D#2 48 20
+    14016 guitar D1 36 20
+    14016 guitar D2 36 20
+    14016 guitar A1 36 20
+    14088 guitar D1 24 20
+    14088 guitar D2 24 20
+    14088 guitar A1 24 20
+    14112 guitar G#1 48 20
+    14112 guitar G#2 48 20
+    14112 guitar D#2 48 20
+    14160 guitar D1 24 20
+    14160 guitar D2 24 20
+    14160 guitar A1 24 20
+    14184 guitar G#1 48 20
+    14184 guitar G#2 48 20
+    14184 guitar D#2 48 20
+    14232 guitar D1 36 20
+    14232 guitar D2 36 20
+    14232 guitar A1 36 20
+    14304 guitar D1 24 20
+    14304 guitar D2 24 20
+    14304 guitar A1 24 20
+    14328 guitar F1 48 20
+    14328 guitar F2 48 20
+    14328 guitar C2 48 20
+    14376 guitar D1 36 20
+    14376 guitar D2 36 20
+    14376 guitar A1 36 20
+    14448 guitar D1 24 20
+    14448 guitar D2 24 20
+    14448 guitar A1 24 20
+    14472 guitar G#1 48 20
+    14472 guitar G#2 48 20
+    14472 guitar D#2 48 20
+    14520 guitar D1 24 20
+    14520 guitar D2 24 20
+    14520 guitar A1 24 20
+    14544 guitar G#1 48 20
+    14544 guitar G#2 48 20
+    14544 guitar D#2 48 20
+    14592 guitar D1 36 20
+    14592 guitar D2 36 20
+    14592 guitar A1 36 20
+    14664 guitar D1 24 20
+    14664 guitar D2 24 20
+    14664 guitar A1 24 20
+    14688 guitar G#1 48 20
+    14688 guitar G#2 48 20
+    14688 guitar D#2 48 20
+    14736 guitar D1 24 20
+    14736 guitar D2 24 20
+    14736 guitar A1 24 20
+    14760 guitar G#1 48 20
+    14760 guitar G#2 48 20
+    14760 guitar D#2 48 20
+    14808 guitar D1 36 20
+    14808 guitar D2 36 20
+    14808 guitar A1 36 20
+    14880 guitar D1 24 20
+    14880 guitar D2 24 20
+    14880 guitar A1 24 20
+    14904 guitar F1 48 20
+    14904 guitar F2 48 20
+    14904 guitar C2 48 20
+    14952 guitar D1 36 20
+    14952 guitar D2 36 20
+    14952 guitar A1 36 20
+    15024 guitar D1 24 20
+    15024 guitar D2 24 20
+    15024 guitar A1 24 20
+    15048 guitar G#1 48 20
+    15048 guitar G#2 48 20
+    15048 guitar D#2 48 20
+    15096 guitar D1 24 20
+    15096 guitar D2 24 20
+    15096 guitar A1 24 20
+    15120 guitar G#1 48 20
+    15120 guitar G#2 48 20
+    15120 guitar D#2 48 20
+    15168 guitar D1 36 20
+    15168 guitar D2 36 20
+    15168 guitar A1 36 20
+    15240 guitar D1 24 20
+    15240 guitar D2 24 20
+    15240 guitar A1 24 20
+    15264 guitar G#1 48 20
+    15264 guitar G#2 48 20
+    15264 guitar D#2 48 20
+    15312 guitar D1 24 20
+    15312 guitar D2 24 20
+    15312 guitar A1 24 20
+    15336 guitar G#1 48 20
+    15336 guitar G#2 48 20
+    15336 guitar D#2 48 20
+    15384 guitar D1 36 20
+    15384 guitar D2 36 20
+    15384 guitar A1 36 20
+    15456 guitar D1 24 20
+    15456 guitar D2 24 20
+    15456 guitar A1 24 20
+    15480 guitar F1 48 20
+    15480 guitar F2 48 20
+    15480 guitar C2 48 20
+    15528 guitar D1 36 20
+    15528 guitar D2 36 20
+    15528 guitar A1 36 20
+    15600 guitar D1 24 20
+    15600 guitar D2 24 20
+    15600 guitar A1 24 20
+    15624 guitar G#1 48 20
+    15624 guitar G#2 48 20
+    15624 guitar D#2 48 20
+    15672 guitar D1 24 20
+    15672 guitar D2 24 20
+    15672 guitar A1 24 20
+    15696 guitar G#1 48 20
+    15696 guitar G#2 48 20
+    15696 guitar D#2 48 20
+    15744 guitar D1 36 20
+    15744 guitar D2 36 20
+    15744 guitar A1 36 20
+    15816 guitar D1 24 20
+    15816 guitar D2 24 20
+    15816 guitar A1 24 20
+    15840 guitar G#1 48 20
+    15840 guitar G#2 48 20
+    15840 guitar D#2 48 20
+    15888 guitar D1 24 20
+    15888 guitar D2 24 20
+    15888 guitar A1 24 20
+    15912 guitar G#1 48 20
+    15912 guitar G#2 48 20
+    15912 guitar D#2 48 20
+    15960 guitar D1 36 20
+    15960 guitar D2 36 20
+    15960 guitar A1 36 20
+    16032 guitar D1 24 20
+    16032 guitar D2 24 20
+    16032 guitar A1 24 20
+    16056 guitar F1 48 20
+    16056 guitar F2 48 20
+    16056 guitar C2 48 20
+    16104 guitar D1 36 20
+    16104 guitar D2 36 20
+    16104 guitar A1 36 20
+    16560 guitar A1 24 20
+    16560 guitar D2 24 20
+    16560 guitar D1 24 20
+    16584 guitar A1 24 20
+    16584 guitar D2 24 20
+    16584 guitar D1 24 20
+    16608 guitar A1 24 20
+    16608 guitar D2 24 20
+    16608 guitar D1 24 20
+    16632 guitar C2 48 20
+    16632 guitar F2 48 20
+    16632 guitar F1 48 20
+    16680 guitar A1 36 20
+    16680 guitar D1 36 20
+    16680 guitar D2 36 20
+    17136 guitar D2 24 20
+    17136 guitar A1 24 20
+    17136 guitar D1 24 20
+    17160 guitar D2 24 20
+    17160 guitar A1 24 20
+    17160 guitar D1 24 20
+    17184 guitar D2 24 20
+    17184 guitar A1 24 20
+    17184 guitar D1 24 20
+    17208 guitar F2 48 20
+    17208 guitar C2 48 20
+    17208 guitar F1 48 20
+    17256 guitar D2 36 20
+    17256 guitar A1 36 20
+    17256 guitar D1 36 20
+    17712 guitar D2 24 20
+    17712 guitar A1 24 20
+    17712 guitar D1 24 20
+    17736 guitar D2 24 20
+    17736 guitar A1 24 20
+    17736 guitar D1 24 20
+    17760 guitar D2 24 20
+    17760 guitar A1 24 20
+    17760 guitar D1 24 20
+    17784 guitar F2 48 20
+    17784 guitar C2 48 20
+    17784 guitar F1 48 20
+    17832 guitar D2 36 20
+    17832 guitar A1 36 20
+    17832 guitar D1 36 20
+    18288 guitar D2 24 20
+    18288 guitar A1 24 20
+    18288 guitar D1 24 20
+    18312 guitar D2 24 20
+    18312 guitar A1 24 20
+    18312 guitar D1 24 20
+    18336 guitar D2 24 20
+    18336 guitar A1 24 20
+    18336 guitar D1 24 20
+    18360 guitar F2 48 20
+    18360 guitar C2 48 20
+    18360 guitar F1 48 20
+    18408 guitar D2 36 20
+    18408 guitar A1 36 20
+    18408 guitar D1 36 20
+    18864 guitar D2 24 20
+    18864 guitar A1 24 20
+    18864 guitar D1 24 20
+    18888 guitar D2 24 20
+    18888 guitar A1 24 20
+    18888 guitar D1 24 20
+    18912 guitar D2 24 20
+    18912 guitar A1 24 20
+    18912 guitar D1 24 20
+    18936 guitar F2 48 20
+    18936 guitar C2 48 20
+    18936 guitar F1 48 20
+    18984 guitar D1 36 20
+    18984 guitar A1 36 20
+    18984 guitar D2 36 20
+    19440 guitar D2 24 20
+    19440 guitar A1 24 20
+    19440 guitar D1 24 20
+    19464 guitar D2 24 20
+    19464 guitar A1 24 20
+    19464 guitar D1 24 20
+    19488 guitar D2 24 20
+    19488 guitar A1 24 20
+    19488 guitar D1 24 20
+    19512 guitar F2 48 20
+    19512 guitar C2 48 20
+    19512 guitar F1 48 20
+    19560 guitar D2 36 20
+    19560 guitar A1 36 20
+    19560 guitar D1 36 20
+    20016 guitar D2 24 20
+    20016 guitar A1 24 20
+    20016 guitar D1 24 20
+    20040 guitar D2 24 20
+    20040 guitar A1 24 20
+    20040 guitar D1 24 20
+    20064 guitar D2 24 20
+    20064 guitar A1 24 20
+    20064 guitar D1 24 20
+    20088 guitar F2 48 20
+    20088 guitar C2 48 20
+    20088 guitar F1 48 20
+    20136 guitar D2 36 20
+    20136 guitar A1 36 20
+    20136 guitar D1 36 20
+    20592 guitar D2 24 20
+    20592 guitar A1 24 20
+    20592 guitar D1 24 20
+    20616 guitar D2 24 20
+    20616 guitar A1 24 20
+    20616 guitar D1 24 20
+    20640 guitar D2 24 20
+    20640 guitar A1 24 20
+    20640 guitar D1 24 20
+    20664 guitar D2 24 20
+    20664 guitar A1 24 20
+    20664 guitar D1 24 20
+    20688 guitar D2 24 20
+    20688 guitar A1 24 20
+    20688 guitar D1 24 20
+    20712 guitar D2 24 20
+    20712 guitar A1 24 20
+    20712 guitar D1 24 20
+    20784 guitar D1 24 20
+    20784 guitar D2 24 20
+    20784 guitar A1 24 20
+    20808 guitar G#1 48 20
+    20808 guitar G#2 48 20
+    20808 guitar D#2 48 20
+    20856 guitar D1 24 20
+    20856 guitar D2 24 20
+    20856 guitar A1 24 20
+    20880 guitar G#1 48 20
+    20880 guitar G#2 48 20
+    20880 guitar D#2 48 20
+    20928 guitar D1 36 20
+    20928 guitar D2 36 20
+    20928 guitar A1 36 20
+    21000 guitar D1 24 20
+    21000 guitar D2 24 20
+    21000 guitar A1 24 20
+    21024 guitar G#1 48 20
+    21024 guitar G#2 48 20
+    21024 guitar D#2 48 20
+    21072 guitar D1 24 20
+    21072 guitar D2 24 20
+    21072 guitar A1 24 20
+    21096 guitar G#1 48 20
+    21096 guitar G#2 48 20
+    21096 guitar D#2 48 20
+    21144 guitar D1 36 20
+    21144 guitar D2 36 20
+    21144 guitar A1 36 20
+    21216 guitar D1 24 20
+    21216 guitar D2 24 20
+    21216 guitar A1 24 20
+    21240 guitar F1 48 20
+    21240 guitar F2 48 20
+    21240 guitar C2 48 20
+    21288 guitar D1 36 20
+    21288 guitar D2 36 20
+    21288 guitar A1 36 20
+    21360 guitar D1 24 20
+    21360 guitar D2 24 20
+    21360 guitar A1 24 20
+    21384 guitar G#1 48 20
+    21384 guitar G#2 48 20
+    21384 guitar D#2 48 20
+    21432 guitar D1 24 20
+    21432 guitar D2 24 20
+    21432 guitar A1 24 20
+    21456 guitar G#1 48 20
+    21456 guitar G#2 48 20
+    21456 guitar D#2 48 20
+    21504 guitar D1 36 20
+    21504 guitar D2 36 20
+    21504 guitar A1 36 20
+    21576 guitar D1 24 20
+    21576 guitar D2 24 20
+    21576 guitar A1 24 20
+    21600 guitar G#1 48 20
+    21600 guitar G#2 48 20
+    21600 guitar D#2 48 20
+    21648 guitar D1 24 20
+    21648 guitar D2 24 20
+    21648 guitar A1 24 20
+    21672 guitar G#1 48 20
+    21672 guitar G#2 48 20
+    21672 guitar D#2 48 20
+    21720 guitar D1 36 20
+    21720 guitar D2 36 20
+    21720 guitar A1 36 20
+    21792 guitar D1 24 20
+    21792 guitar D2 24 20
+    21792 guitar A1 24 20
+    21816 guitar F1 48 20
+    21816 guitar F2 48 20
+    21816 guitar C2 48 20
+    21864 guitar D1 36 20
+    21864 guitar D2 36 20
+    21864 guitar A1 36 20
+    21936 guitar D1 24 20
+    21936 guitar D2 24 20
+    21936 guitar A1 24 20
+    21960 guitar G#1 48 20
+    21960 guitar G#2 48 20
+    21960 guitar D#2 48 20
+    22008 guitar D1 24 20
+    22008 guitar D2 24 20
+    22008 guitar A1 24 20
+    22032 guitar G#1 48 20
+    22032 guitar G#2 48 20
+    22032 guitar D#2 48 20
+    22080 guitar D1 36 20
+    22080 guitar D2 36 20
+    22080 guitar A1 36 20
+    22152 guitar D1 24 20
+    22152 guitar D2 24 20
+    22152 guitar A1 24 20
+    22176 guitar G#1 48 20
+    22176 guitar G#2 48 20
+    22176 guitar D#2 48 20
+    22224 guitar D1 24 20
+    22224 guitar D2 24 20
+    22224 guitar A1 24 20
+    22248 guitar G#1 48 20
+    22248 guitar G#2 48 20
+    22248 guitar D#2 48 20
+    22296 guitar D1 36 20
+    22296 guitar D2 36 20
+    22296 guitar A1 36 20
+    22368 guitar D1 24 20
+    22368 guitar D2 24 20
+    22368 guitar A1 24 20
+    22392 guitar F1 48 20
+    22392 guitar F2 48 20
+    22392 guitar C2 48 20
+    22440 guitar D1 36 20
+    22440 guitar D2 36 20
+    22440 guitar A1 36 20
+    22512 guitar D1 24 20
+    22512 guitar D2 24 20
+    22512 guitar A1 24 20
+    22536 guitar G#1 48 20
+    22536 guitar G#2 48 20
+    22536 guitar D#2 48 20
+    22584 guitar D1 24 20
+    22584 guitar D2 24 20
+    22584 guitar A1 24 20
+    22608 guitar G#1 48 20
+    22608 guitar G#2 48 20
+    22608 guitar D#2 48 20
+    22656 guitar D1 36 20
+    22656 guitar D2 36 20
+    22656 guitar A1 36 20
+    22728 guitar D1 24 20
+    22728 guitar D2 24 20
+    22728 guitar A1 24 20
+    22752 guitar G#1 48 20
+    22752 guitar D#2 48 20
+    22752 guitar G#2 48 20
+    22800 guitar D1 24 20
+    22800 guitar D2 24 20
+    22800 guitar A1 24 20
+    22824 guitar G#1 48 20
+    22824 guitar D#2 48 20
+    22824 guitar G#2 48 20
+    22872 guitar D1 36 20
+    22872 guitar D2 36 20
+    22872 guitar A1 36 20
+    22944 guitar D1 24 20
+    22944 guitar D2 24 20
+    22944 guitar A1 24 20
+    22968 guitar F1 48 20
+    22968 guitar F2 48 20
+    22968 guitar C2 48 20
+    23016 guitar D1 36 20
+    23016 guitar D2 36 20
+    23016 guitar A1 36 20
+    23040 guitar D2 48 20
+    23040 guitar A2 48 20
+    23040 guitar D3 48 20
+    23064 guitar D2 48 20
+    23064 guitar A2 48 20
+    23064 guitar D3 48 20
+    23088 guitar D2 48 20
+    23088 guitar A2 48 20
+    23088 guitar D3 48 20
+    23112 guitar D2 48 20
+    23112 guitar A2 48 20
+    23112 guitar D3 48 20
+    23136 guitar D2 48 20
+    23136 guitar D3 48 20
+    23136 guitar A2 48 20
+    23160 guitar D2 48 20
+    23160 guitar A2 48 20
+    23160 guitar D3 48 20
+    23184 guitar D2 48 20
+    23184 guitar D3 48 20
+    23184 guitar A2 48 20
+    23208 guitar D2 48 20
+    23208 guitar D3 48 20
+    23208 guitar A2 48 20
+    23232 guitar D2 48 20
+    23232 guitar D3 48 20
+    23232 guitar A2 48 20
+    23256 guitar D2 48 20
+    23256 guitar D3 48 20
+    23256 guitar A2 48 20
+    23280 guitar D2 24 20
+    23280 guitar D3 24 20
+    23280 guitar A2 24 20
+    23304 guitar C#2 48 20
+    23304 guitar G#2 48 20
+    23304 guitar C#3 48 20
+    23328 guitar C#2 48 20
+    23328 guitar G#2 48 20
+    23328 guitar C#3 48 20
+    23352 guitar C#2 48 20
+    23352 guitar G#2 48 20
+    23352 guitar C#3 48 20
+    23376 guitar C#2 48 20
+    23376 guitar G#2 48 20
+    23376 guitar C#3 48 20
+    23400 guitar C#2 48 20
+    23400 guitar G#2 48 20
+    23400 guitar C#3 48 20
+    23424 guitar C#2 48 20
+    23424 guitar G#2 48 20
+    23424 guitar C#3 48 20
+    23448 guitar C#2 48 20
+    23448 guitar G#2 48 20
+    23448 guitar C#3 48 20
+    23472 guitar C#2 48 20
+    23472 guitar G#2 48 20
+    23472 guitar C#3 48 20
+    23496 guitar C#2 48 20
+    23496 guitar G#2 48 20
+    23496 guitar C#3 48 20
+    23520 guitar C#2 48 20
+    23520 guitar G#2 48 20
+    23520 guitar C#3 48 20
+    23544 guitar C#2 48 20
+    23544 guitar G#2 48 20
+    23544 guitar C#3 48 20
+    23568 guitar C#2 24 20
+    23568 guitar G#2 24 20
+    23568 guitar C#3 24 20
+    23592 guitar C2 48 20
+    23592 guitar C3 48 20
+    23592 guitar G2 48 20
+    23616 guitar C2 48 20
+    23616 guitar G2 48 20
+    23616 guitar C3 48 20
+    23640 guitar C2 48 20
+    23640 guitar G2 48 20
+    23640 guitar C3 48 20
+    23664 guitar C2 48 20
+    23664 guitar G2 48 20
+    23664 guitar C3 48 20
+    23688 guitar C2 48 20
+    23688 guitar G2 48 20
+    23688 guitar C3 48 20
+    23712 guitar C2 48 20
+    23712 guitar G2 48 20
+    23712 guitar C3 48 20
+    23736 guitar C2 48 20
+    23736 guitar G2 48 20
+    23736 guitar C3 48 20
+    23760 guitar C2 48 20
+    23760 guitar G2 48 20
+    23760 guitar C3 48 20
+    23784 guitar C2 48 20
+    23784 guitar G2 48 20
+    23784 guitar C3 48 20
+    23808 guitar C2 48 20
+    23808 guitar G2 48 20
+    23808 guitar C3 48 20
+    23832 guitar C2 48 20
+    23832 guitar G2 48 20
+    23832 guitar C3 48 20
+    23856 guitar C2 48 20
+    23856 guitar G2 24 20
+    23856 guitar C3 24 20
+    23880 guitar B2 48 20
+    23880 guitar F#2 48 20
+    23880 guitar B1 72 20
+    23904 guitar B2 48 20
+    23904 guitar F#2 48 20
+    23928 guitar B1 48 20
+    23928 guitar B2 48 20
+    23928 guitar F#2 48 20
+    23952 guitar B1 48 20
+    23952 guitar B2 48 20
+    23952 guitar F#2 48 20
+    23976 guitar B1 48 20
+    23976 guitar B2 48 20
+    23976 guitar F#2 48 20
+    24000 guitar B1 48 20
+    24000 guitar B2 48 20
+    24000 guitar F#2 48 20
+    24024 guitar B1 24 20
+    24024 guitar B2 24 20
+    24024 guitar F#2 48 20
+    24048 guitar B1 48 20
+    24048 guitar B2 48 20
+    24048 guitar F#2 48 20
+    24096 guitar C2 24 20
+    24096 guitar C3 24 20
+    24096 guitar G2 24 20
+    24120 guitar C#2 48 20
+    24120 guitar C#3 48 20
+    24120 guitar G#2 48 20
+    24168 guitar D2 48 20
+    24168 guitar D3 48 20
+    24168 guitar A2 48 20
+    24192 guitar D2 48 20
+    24192 guitar A2 48 20
+    24192 guitar D3 48 20
+    24216 guitar D2 48 20
+    24216 guitar A2 48 20
+    24216 guitar D3 48 20
+    24240 guitar D2 48 20
+    24240 guitar A2 48 20
+    24240 guitar D3 48 20
+    24264 guitar D2 48 20
+    24264 guitar A2 48 20
+    24264 guitar D3 48 20
+    24288 guitar D2 48 20
+    24288 guitar A2 48 20
+    24288 guitar D3 48 20
+    24312 guitar D2 48 20
+    24312 guitar A2 48 20
+    24312 guitar D3 48 20
+    24336 guitar D2 48 20
+    24336 guitar A2 48 20
+    24336 guitar D3 48 20
+    24360 guitar D2 48 20
+    24360 guitar A2 48 20
+    24360 guitar D3 48 20
+    24384 guitar D2 48 20
+    24384 guitar A2 48 20
+    24384 guitar D3 48 20
+    24408 guitar D2 48 20
+    24408 guitar A2 48 20
+    24408 guitar D3 48 20
+    24432 guitar D2 24 20
+    24432 guitar A2 24 20
+    24432 guitar D3 24 20
+    24456 guitar C#2 48 20
+    24456 guitar C#3 48 20
+    24456 guitar G#2 48 20
+    24480 guitar C#2 48 20
+    24480 guitar C#3 48 20
+    24480 guitar G#2 48 20
+    24504 guitar C#2 48 20
+    24504 guitar C#3 48 20
+    24504 guitar G#2 48 20
+    24528 guitar C#2 48 20
+    24528 guitar C#3 48 20
+    24528 guitar G#2 48 20
+    24552 guitar C#2 48 20
+    24552 guitar C#3 48 20
+    24552 guitar G#2 48 20
+    24576 guitar C#2 48 20
+    24576 guitar C#3 48 20
+    24576 guitar G#2 48 20
+    24600 guitar C#2 48 20
+    24600 guitar C#3 48 20
+    24600 guitar G#2 48 20
+    24624 guitar C#2 48 20
+    24624 guitar C#3 48 20
+    24624 guitar G#2 48 20
+    24648 guitar C#2 48 20
+    24648 guitar C#3 48 20
+    24648 guitar G#2 48 20
+    24672 guitar C#2 48 20
+    24672 guitar C#3 48 20
+    24672 guitar G#2 48 20
+    24696 guitar C#2 48 20
+    24696 guitar C#3 48 20
+    24696 guitar G#2 48 20
+    24720 guitar C#2 24 20
+    24720 guitar C#3 24 20
+    24720 guitar G#2 24 20
+    24744 guitar C3 48 20
+    24744 guitar G2 48 20
+    24744 guitar C2 48 20
+    24768 guitar C2 48 20
+    24768 guitar C3 48 20
+    24768 guitar G2 48 20
+    24792 guitar C2 48 20
+    24792 guitar C3 48 20
+    24792 guitar G2 48 20
+    24816 guitar C2 48 20
+    24816 guitar G2 48 20
+    24816 guitar C3 48 20
+    24840 guitar C2 48 20
+    24840 guitar G2 48 20
+    24840 guitar C3 48 20
+    24864 guitar C2 48 20
+    24864 guitar G2 48 20
+    24864 guitar C3 48 20
+    24888 guitar C2 48 20
+    24888 guitar G2 48 20
+    24888 guitar C3 48 20
+    24912 guitar C2 48 20
+    24912 guitar G2 48 20
+    24912 guitar C3 48 20
+    24936 guitar C2 48 20
+    24936 guitar G2 48 20
+    24936 guitar C3 48 20
+    24960 guitar C2 48 20
+    24960 guitar G2 48 20
+    24960 guitar C3 48 20
+    24984 guitar C2 48 20
+    24984 guitar G2 48 20
+    24984 guitar C3 48 20
+    25008 guitar C2 24 20
+    25008 guitar G2 24 20
+    25008 guitar C3 24 20
+    25032 guitar B1 48 20
+    25032 guitar B2 48 20
+    25032 guitar F#2 48 20
+    25056 guitar B1 48 20
+    25056 guitar B2 48 20
+    25056 guitar F#2 48 20
+    25080 guitar B1 48 20
+    25080 guitar B2 48 20
+    25080 guitar F#2 48 20
+    25104 guitar B1 48 20
+    25104 guitar B2 48 20
+    25104 guitar F#2 48 20
+    25128 guitar B1 48 20
+    25128 guitar B2 48 20
+    25128 guitar F#2 48 20
+    25152 guitar B1 48 20
+    25152 guitar B2 48 20
+    25152 guitar F#2 48 20
+    25176 guitar B1 48 20
+    25176 guitar B2 48 20
+    25176 guitar F#2 48 20
+    25200 guitar B2 48 20
+    25200 guitar F#2 48 20
+    25200 guitar B1 48 20
+    25224 guitar B2 48 20
+    25224 guitar F#2 48 20
+    25224 guitar B1 48 20
+    25248 guitar B2 48 20
+    25248 guitar F#2 48 20
+    25248 guitar B1 48 20
+    25272 guitar B2 48 20
+    25272 guitar F#2 48 20
+    25272 guitar B1 48 20
+    25296 guitar B2 48 20
+    25296 guitar F#2 48 20
+    25296 guitar B1 48 20
+    25320 guitar B2 24 20
+    25320 guitar F#2 24 20
+    25320 guitar B1 24 20
+    25392 guitar D1 24 20
+    25392 guitar A1 24 20
+    25392 guitar D2 24 20
+    25416 guitar D#2 48 20
+    25416 guitar G#2 48 20
+    25416 guitar G#1 48 20
+    25464 guitar D1 24 20
+    25464 guitar A1 24 20
+    25464 guitar D2 24 20
+    25488 guitar G#2 48 20
+    25488 guitar D#2 48 20
+    25488 guitar G#1 48 20
+    25536 guitar D1 36 20
+    25536 guitar A1 36 20
+    25536 guitar D2 36 20
+    25608 guitar D1 24 20
+    25608 guitar A1 24 20
+    25608 guitar D2 24 20
+    25632 guitar D#2 48 20
+    25632 guitar G#2 48 20
+    25632 guitar G#1 48 20
+    25680 guitar D1 24 20
+    25680 guitar A1 24 20
+    25680 guitar D2 24 20
+    25704 guitar G#1 48 20
+    25704 guitar D#2 48 20
+    25704 guitar G#2 48 20
+    25752 guitar D1 36 20
+    25752 guitar A1 36 20
+    25752 guitar D2 36 20
+    25824 guitar D1 24 20
+    25824 guitar A1 24 20
+    25824 guitar D2 24 20
+    25848 guitar F2 48 20
+    25848 guitar C2 48 20
+    25848 guitar F1 48 20
+    25896 guitar D1 36 20
+    25896 guitar A1 36 20
+    25896 guitar D2 36 20
+    25968 guitar D1 24 20
+    25968 guitar A1 24 20
+    25968 guitar D2 24 20
+    25992 guitar G#2 48 20
+    25992 guitar D#2 48 20
+    25992 guitar G#1 48 20
+    26040 guitar D1 24 20
+    26040 guitar A1 24 20
+    26040 guitar D2 24 20
+    26064 guitar G#2 48 20
+    26064 guitar D#2 48 20
+    26064 guitar G#1 48 20
+    26112 guitar D1 36 20
+    26112 guitar A1 36 20
+    26112 guitar D2 36 20
+    26184 guitar D1 24 20
+    26184 guitar A1 24 20
+    26184 guitar D2 24 20
+    26208 guitar G#2 48 20
+    26208 guitar D#2 48 20
+    26208 guitar G#1 48 20
+    26256 guitar D1 24 20
+    26256 guitar A1 24 20
+    26256 guitar D2 24 20
+    26280 guitar G#2 48 20
+    26280 guitar D#2 48 20
+    26280 guitar G#1 48 20
+    26328 guitar D1 36 20
+    26328 guitar A1 36 20
+    26328 guitar D2 36 20
+    26400 guitar D1 24 20
+    26400 guitar D2 24 20
+    26400 guitar A1 24 20
+    26424 guitar F2 48 20
+    26424 guitar C2 48 20
+    26424 guitar F1 48 20
+    26472 guitar D1 36 20
+    26472 guitar D2 36 20
+    26472 guitar A1 36 20
+    26544 guitar D1 24 20
+    26544 guitar D2 24 20
+    26544 guitar A1 24 20
+    26568 guitar G#2 48 20
+    26568 guitar D#2 48 20
+    26568 guitar G#1 48 20
+    26616 guitar D1 24 20
+    26616 guitar D2 24 20
+    26616 guitar A1 24 20
+    26640 guitar D#2 48 20
+    26640 guitar G#2 48 20
+    26640 guitar G#1 48 20
+    26688 guitar D1 36 20
+    26688 guitar D2 36 20
+    26688 guitar A1 36 20
+    26760 guitar D1 24 20
+    26760 guitar D2 24 20
+    26760 guitar A1 24 20
+    26784 guitar G#1 48 20
+    26784 guitar D#2 48 20
+    26784 guitar G#2 48 20
+    26832 guitar D1 24 20
+    26832 guitar D2 24 20
+    26832 guitar A1 24 20
+    26856 guitar G#1 48 20
+    26856 guitar D#2 48 20
+    26856 guitar G#2 48 20
+    26904 guitar D1 36 20
+    26904 guitar A1 36 20
+    26904 guitar D2 36 20
+    26976 guitar D1 24 20
+    26976 guitar D2 24 20
+    26976 guitar A1 24 20
+    27000 guitar F2 48 20
+    27000 guitar C2 48 20
+    27000 guitar F1 48 20
+    27048 guitar D1 36 20
+    27048 guitar A1 36 20
+    27048 guitar D2 36 20
+    27120 guitar D1 24 20
+    27120 guitar A1 24 20
+    27120 guitar D2 24 20
+    27144 guitar G#2 48 20
+    27144 guitar D#2 48 20
+    27144 guitar G#1 48 20
+    27192 guitar D1 24 20
+    27192 guitar A1 24 20
+    27192 guitar D2 24 20
+    27216 guitar G#2 48 20
+    27216 guitar D#2 48 20
+    27216 guitar G#1 48 20
+    27264 guitar D1 36 20
+    27264 guitar A1 36 20
+    27264 guitar D2 48 20
+    27336 guitar D1 24 20
+    27336 guitar A1 24 20
+    27336 guitar D2 24 20
+    27360 guitar G#1 48 20
+    27360 guitar D#2 48 20
+    27360 guitar G#2 48 20
+    27408 guitar D1 24 20
+    27408 guitar A1 24 20
+    27408 guitar D2 24 20
+    27432 guitar G#1 48 20
+    27432 guitar D#2 48 20
+    27432 guitar G#2 48 20
+    27480 guitar D1 36 20
+    27480 guitar A1 36 20
+    27480 guitar D2 36 20
+    27552 guitar D1 24 20
+    27552 guitar A1 24 20
+    27552 guitar D2 24 20
+    27576 guitar F1 48 20
+    27576 guitar C2 48 20
+    27576 guitar F2 48 20
+    27624 guitar D1 36 20
+    27624 guitar A1 36 20
+    27624 guitar D2 36 20
+    28080 guitar D2 24 20
+    28080 guitar A1 24 20
+    28080 guitar D1 24 20
+    28104 guitar D2 24 20
+    28104 guitar A1 24 20
+    28104 guitar D1 24 20
+    28128 guitar D2 24 20
+    28128 guitar A1 24 20
+    28128 guitar D1 24 20
+    28152 guitar F2 48 20
+    28152 guitar C2 48 20
+    28152 guitar F1 48 20
+    28200 guitar D2 36 20
+    28200 guitar A1 36 20
+    28200 guitar D1 36 20
+    28656 guitar D1 24 20
+    28656 guitar A1 24 20
+    28656 guitar D2 24 20
+    28680 guitar D1 24 20
+    28680 guitar A1 24 20
+    28680 guitar D2 24 20
+    28704 guitar D1 24 20
+    28704 guitar A1 24 20
+    28704 guitar D2 24 20
+    28728 guitar F1 48 20
+    28728 guitar C2 48 20
+    28728 guitar F2 48 20
+    28776 guitar D1 36 20
+    28776 guitar A1 36 20
+    28776 guitar D2 36 20
+    29232 guitar D1 24 20
+    29232 guitar A1 24 20
+    29232 guitar D2 24 20
+    29256 guitar D1 24 20
+    29256 guitar A1 24 20
+    29256 guitar D2 24 20
+    29280 guitar D1 24 20
+    29280 guitar A1 24 20
+    29280 guitar D2 24 20
+    29304 guitar F1 48 20
+    29304 guitar C2 48 20
+    29304 guitar F2 48 20
+    29352 guitar D1 36 20
+    29352 guitar A1 36 20
+    29352 guitar D2 36 20
+    29808 guitar D1 24 20
+    29808 guitar A1 24 20
+    29808 guitar D2 24 20
+    29832 guitar D1 24 20
+    29832 guitar A1 24 20
+    29832 guitar D2 24 20
+    29856 guitar D1 24 20
+    29856 guitar A1 24 20
+    29856 guitar D2 24 20
+    29880 guitar D1 24 20
+    29880 guitar A1 24 20
+    29880 guitar D2 24 20
+    29904 guitar D1 24 20
+    29904 guitar A1 24 20
+    29904 guitar D2 24 20
+    29928 guitar D1 24 20
+    29928 guitar A1 24 20
+    29928 guitar D2 24 20
+    30000 guitar D1 24 20
+    30000 guitar D2 24 20
+    30000 guitar A1 24 20
+    30024 guitar G#2 48 20
+    30024 guitar G#1 48 20
+    30024 guitar D#2 48 20
+    30072 guitar D1 24 20
+    30072 guitar D2 24 20
+    30072 guitar A1 24 20
+    30096 guitar G#1 48 20
+    30096 guitar G#2 48 20
+    30096 guitar D#2 48 20
+    30144 guitar D1 36 20
+    30144 guitar D2 36 20
+    30144 guitar A1 36 20
+    30216 guitar D1 24 20
+    30216 guitar D2 24 20
+    30216 guitar A1 24 20
+    30240 guitar G#1 48 20
+    30240 guitar G#2 48 20
+    30240 guitar D#2 48 20
+    30288 guitar D1 24 20
+    30288 guitar D2 24 20
+    30288 guitar A1 24 20
+    30312 guitar G#1 48 20
+    30312 guitar G#2 48 20
+    30312 guitar D#2 48 20
+    30360 guitar D1 36 20
+    30360 guitar D2 36 20
+    30360 guitar A1 36 20
+    30432 guitar D1 24 20
+    30432 guitar A1 24 20
+    30432 guitar D2 24 20
+    30456 guitar F1 48 20
+    30456 guitar C2 48 20
+    30456 guitar F2 48 20
+    30504 guitar D1 36 20
+    30504 guitar A1 36 20
+    30504 guitar D2 36 20
+    30576 guitar D1 24 20
+    30576 guitar D2 24 20
+    30576 guitar A1 24 20
+    30600 guitar G#1 48 20
+    30600 guitar G#2 48 20
+    30600 guitar D#2 48 20
+    30648 guitar D1 24 20
+    30648 guitar D2 24 20
+    30648 guitar A1 24 20
+    30672 guitar G#1 48 20
+    30672 guitar G#2 48 20
+    30672 guitar D#2 48 20
+    30720 guitar D1 36 20
+    30720 guitar D2 36 20
+    30720 guitar A1 36 20
+    30792 guitar A1 24 20
+    30792 guitar D2 24 20
+    30792 guitar D1 24 20
+    30816 guitar D#2 48 20
+    30816 guitar G#2 48 20
+    30816 guitar G#1 48 20
+    30864 guitar A1 24 20
+    30864 guitar D2 24 20
+    30864 guitar D1 24 20
+    30888 guitar D#2 48 20
+    30888 guitar G#2 48 20
+    30888 guitar G#1 48 20
+    30936 guitar A1 36 20
+    30936 guitar D2 36 20
+    30936 guitar D1 36 20
+    31008 guitar D1 24 20
+    31008 guitar A1 24 20
+    31008 guitar D2 24 20
+    31032 guitar F1 48 20
+    31032 guitar C2 48 20
+    31032 guitar F2 48 20
+    31080 guitar D1 36 20
+    31080 guitar A1 36 20
+    31080 guitar D2 36 20
+    31152 guitar D2 24 20
+    31152 guitar D1 24 20
+    31152 guitar A1 24 20
+    31176 guitar G#2 48 20
+    31176 guitar G#1 48 20
+    31176 guitar D#2 48 20
+    31224 guitar D2 24 20
+    31224 guitar D1 24 20
+    31224 guitar A1 24 20
+    31248 guitar G#2 48 20
+    31248 guitar G#1 48 20
+    31248 guitar D#2 48 20
+    31296 guitar D2 36 20
+    31296 guitar D1 36 20
+    31296 guitar A1 36 20
+    31368 guitar D1 24 20
+    31368 guitar D2 24 20
+    31368 guitar A1 24 20
+    31392 guitar G#1 48 20
+    31392 guitar G#2 48 20
+    31392 guitar D#2 48 20
+    31440 guitar D1 24 20
+    31440 guitar D2 24 20
+    31440 guitar A1 24 20
+    31464 guitar G#1 48 20
+    31464 guitar G#2 48 20
+    31464 guitar D#2 48 20
+    31512 guitar D1 36 20
+    31512 guitar D2 36 20
+    31512 guitar A1 36 20
+    31584 guitar D1 24 20
+    31584 guitar A1 24 20
+    31584 guitar D2 24 20
+    31608 guitar F1 48 20
+    31608 guitar C2 48 20
+    31608 guitar F2 48 20
+    31656 guitar D1 36 20
+    31656 guitar A1 36 20
+    31656 guitar D2 36 20
+    31728 guitar A1 24 20
+    31728 guitar D2 24 20
+    31728 guitar D1 24 20
+    31752 guitar D#2 48 20
+    31752 guitar G#2 48 20
+    31752 guitar G#1 48 20
+    31800 guitar A1 24 20
+    31800 guitar D2 24 20
+    31800 guitar D1 24 20
+    31824 guitar G#2 48 20
+    31824 guitar D#2 48 20
+    31824 guitar G#1 48 20
+    31872 guitar A1 36 20
+    31872 guitar D2 36 20
+    31872 guitar D1 36 20
+    31944 guitar A1 24 20
+    31944 guitar D2 24 20
+    31944 guitar D1 24 20
+    31968 guitar D#2 48 20
+    31968 guitar G#2 48 20
+    31968 guitar G#1 48 20
+    32016 guitar A1 24 20
+    32016 guitar D2 24 20
+    32016 guitar D1 24 20
+    32040 guitar D#2 48 20
+    32040 guitar G#2 48 20
+    32040 guitar G#1 48 20
+    32088 guitar A1 36 20
+    32088 guitar D2 36 20
+    32088 guitar D1 36 20
+    32160 guitar D1 24 20
+    32160 guitar A1 24 20
+    32160 guitar D2 24 20
+    32184 guitar F1 48 20
+    32184 guitar C2 48 20
+    32184 guitar F2 48 20
+    32232 guitar D1 36 20
+    32232 guitar A1 36 20
+    32232 guitar D2 36 20
+    32304 guitar D1 24 20
+    32304 guitar A1 24 20
+    32304 guitar D2 24 20
+    32328 guitar G#1 48 20
+    32328 guitar D#2 48 20
+    32328 guitar G#2 48 20
+    32376 guitar D1 24 20
+    32376 guitar A1 24 20
+    32376 guitar D2 24 20
+    32400 guitar G#1 48 20
+    32400 guitar D#2 48 20
+    32400 guitar G#2 48 20
+    32448 guitar D1 36 20
+    32448 guitar A1 36 20
+    32448 guitar D2 36 20
+    32520 guitar D1 24 20
+    32520 guitar A1 24 20
+    32520 guitar D2 24 20
+    32544 guitar G#1 48 20
+    32544 guitar D#2 48 20
+    32544 guitar G#2 48 20
+    32592 guitar D1 24 20
+    32592 guitar A1 24 20
+    32592 guitar D2 24 20
+    32616 guitar G#1 48 20
+    32616 guitar D#2 48 20
+    32616 guitar G#2 48 20
+    32664 guitar D1 36 20
+    32664 guitar A1 36 20
+    32664 guitar D2 36 20
+    32736 guitar D1 24 20
+    32736 guitar A1 24 20
+    32736 guitar D2 24 20
+    32760 guitar F1 48 20
+    32760 guitar C2 48 20
+    32760 guitar F2 48 20
+    32808 guitar D1 36 20
+    32808 guitar A1 36 20
+    32808 guitar D2 36 20
+    32880 guitar D1 24 20
+    32880 guitar A1 24 20
+    32880 guitar D2 24 20
+    32904 guitar G#1 48 20
+    32904 guitar D#2 48 20
+    32904 guitar G#2 48 20
+    32952 guitar D1 24 20
+    32952 guitar A1 24 20
+    32952 guitar D2 24 20
+    32976 guitar G#1 48 20
+    32976 guitar D#2 48 20
+    32976 guitar G#2 48 20
+    33024 guitar D1 36 20
+    33024 guitar A1 36 20
+    33024 guitar D2 36 20
+    33096 guitar D1 24 20
+    33096 guitar A1 24 20
+    33096 guitar D2 24 20
+    33120 guitar G#1 48 20
+    33120 guitar D#2 48 20
+    33120 guitar G#2 48 20
+    33168 guitar D1 24 20
+    33168 guitar A1 24 20
+    33168 guitar D2 24 20
+    33192 guitar G#1 48 20
+    33192 guitar D#2 48 20
+    33192 guitar G#2 48 20
+    33240 guitar D1 24 20
+    33240 guitar A1 24 20
+    33240 guitar D2 24 20
+    33264 guitar G#1 48 20
+    33264 guitar D#2 48 20
+    33264 guitar G#2 48 20
+    33312 guitar G1 24 20
+    33312 guitar D2 24 20
+    33312 guitar G2 24 20
+    33336 guitar F1 48 20
+    33336 guitar C2 48 20
+    33336 guitar F2 48 20
+    33384 guitar D1 36 20
+    33384 guitar A1 36 20
+    33384 guitar D2 36 20
+    33456 guitar D1 24 20
+    33456 guitar A1 24 20
+    33456 guitar D2 24 20
+    33480 guitar G#1 48 20
+    33480 guitar D#2 48 20
+    33480 guitar G#2 48 20
+    33528 guitar D1 36 20
+    33528 guitar A1 36 20
+    33528 guitar D2 36 20
+    33552 guitar G#1 48 20
+    33552 guitar D#2 48 20
+    33552 guitar G#2 48 20
+    33600 guitar D1 36 20
+    33600 guitar A1 36 20
+    33600 guitar D2 36 20
+    33672 guitar D1 24 20
+    33672 guitar A1 24 20
+    33672 guitar D2 24 20
+    33696 guitar G#1 48 20
+    33696 guitar D#2 48 20
+    33696 guitar G#2 48 20
+    33744 guitar D1 24 20
+    33744 guitar A1 24 20
+    33744 guitar D2 24 20
+    33768 guitar G#1 48 20
+    33768 guitar D#2 48 20
+    33768 guitar G#2 48 20
+    33816 guitar D1 36 20
+    33816 guitar A1 36 20
+    33816 guitar D2 36 20
+    33888 guitar D1 24 20
+    33888 guitar A1 24 20
+    33888 guitar D2 24 20
+    33912 guitar F1 48 20
+    33912 guitar C2 48 20
+    33912 guitar F2 48 20
+    33960 guitar D1 36 20
+    33960 guitar A1 36 20
+    33960 guitar D2 36 20
+    34032 guitar D1 24 20
+    34032 guitar A1 24 20
+    34032 guitar D2 24 20
+    34056 guitar G#1 48 20
+    34056 guitar D#2 48 20
+    34056 guitar G#2 48 20
+    34104 guitar D1 24 20
+    34104 guitar A1 24 20
+    34104 guitar D2 24 20
+    34128 guitar G#1 48 20
+    34128 guitar D#2 48 20
+    34128 guitar G#2 48 20
+    34176 guitar D1 36 20
+    34176 guitar A1 36 20
+    34176 guitar D2 36 20
+    34248 guitar D1 24 20
+    34248 guitar A1 24 20
+    34248 guitar D2 24 20
+    34272 guitar G#1 48 20
+    34272 guitar D#2 48 20
+    34272 guitar G#2 48 20
+    34320 guitar D1 24 20
+    34320 guitar A1 24 20
+    34320 guitar D2 24 20
+    34344 guitar G#1 48 20
+    34344 guitar D#2 48 20
+    34344 guitar G#2 48 20
+    34392 guitar D1 24 20
+    34392 guitar A1 24 20
+    34392 guitar D2 24 20
+    34416 guitar G#1 48 20
+    34416 guitar D#2 48 20
+    34416 guitar G#2 48 20
+    34464 guitar G1 24 20
+    34464 guitar D2 24 20
+    34464 guitar G2 24 20
+    34488 guitar F1 48 20
+    34488 guitar C2 48 20
+    34488 guitar F2 48 20
+    34536 guitar D1 36 20
+    34536 guitar A1 36 20
+    34536 guitar D2 36 20
+    34608 guitar D1 24 20
+    34608 guitar A1 24 20
+    34608 guitar D2 24 20
+    34632 guitar G#1 48 20
+    34632 guitar D#2 48 20
+    34632 guitar G#2 48 20
+    34680 guitar D1 24 20
+    34680 guitar A1 24 20
+    34680 guitar D2 24 20
+    34704 guitar G#1 48 20
+    34704 guitar D#2 48 20
+    34704 guitar G#2 48 20
+    34752 guitar D1 36 20
+    34752 guitar A1 36 20
+    34752 guitar D2 36 20
+    34824 guitar D1 24 20
+    34824 guitar A1 24 20
+    34824 guitar D2 24 20
+    34848 guitar G#2 48 20
+    34848 guitar D#2 48 20
+    34848 guitar G#1 48 20
+    34896 guitar D1 24 20
+    34896 guitar A1 24 20
+    34896 guitar D2 24 20
+    34920 guitar G#1 48 20
+    34920 guitar D#2 48 20
+    34920 guitar G#2 48 20
+    34968 guitar D1 24 20
+    34968 guitar A1 24 20
+    34968 guitar D2 24 20
+    34992 guitar G#1 48 20
+    34992 guitar D#2 48 20
+    34992 guitar G#2 48 20
+    35040 guitar G1 24 20
+    35040 guitar D2 24 20
+    35040 guitar G2 24 20
+    35064 guitar F1 48 20
+    35064 guitar C2 48 20
+    35064 guitar F2 48 20
+    35112 guitar D1 36 20
+    35112 guitar A1 36 20
+    35112 guitar D2 36 20
+    35184 guitar D1 24 20
+    35184 guitar A1 24 20
+    35184 guitar D2 24 20
+    35208 guitar G#1 48 20
+    35208 guitar D#2 48 20
+    35208 guitar G#2 48 20
+    35256 guitar D1 24 20
+    35256 guitar A1 24 20
+    35256 guitar D2 24 20
+    35280 guitar G#2 48 20
+    35280 guitar D#2 48 20
+    35280 guitar G#1 48 20
+    35328 guitar D1 36 20
+    35328 guitar A1 36 20
+    35328 guitar D2 36 20
+    35400 guitar D1 24 20
+    35400 guitar A1 24 20
+    35400 guitar D2 24 20
+    35424 guitar D#2 48 20
+    35424 guitar G#2 48 20
+    35424 guitar G#1 48 20
+    35472 guitar D1 24 20
+    35472 guitar A1 24 20
+    35472 guitar D2 24 20
+    35496 guitar G#1 48 20
+    35496 guitar D#2 48 20
+    35496 guitar G#2 48 20
+    35544 guitar D1 24 20
+    35544 guitar A1 24 20
+    35544 guitar D2 24 20
+    35568 guitar G#1 48 20
+    35568 guitar D#2 48 20
+    35568 guitar G#2 48 20
+    35616 guitar G1 24 20
+    35616 guitar D2 24 20
+    35616 guitar G2 24 20
+    35640 guitar F1 48 20
+    35640 guitar C2 48 20
+    35640 guitar F2 48 20
+    35688 guitar D1 36 20
+    35688 guitar A1 36 20
+    35688 guitar D2 36 20
+    35760 guitar D1 24 20
+    35760 guitar A1 24 20
+    35760 guitar D2 24 20
+    35784 guitar G#1 48 20
+    35784 guitar D#2 48 20
+    35784 guitar G#2 48 20
+    35832 guitar D1 24 20
+    35832 guitar A1 24 20
+    35832 guitar D2 24 20
+    35856 guitar D#2 48 20
+    35856 guitar G#2 48 20
+    35856 guitar G#1 48 20
+    35904 guitar D1 36 20
+    35904 guitar A1 36 20
+    35904 guitar D2 36 20
+    35976 guitar D1 24 20
+    35976 guitar A1 24 20
+    35976 guitar D2 24 20
+    36000 guitar G#1 48 20
+    36000 guitar D#2 48 20
+    36000 guitar G#2 48 20
+    36048 guitar D1 24 20
+    36048 guitar A1 24 20
+    36048 guitar D2 24 20
+    36072 guitar G#1 48 20
+    36072 guitar D#2 48 20
+    36072 guitar G#2 48 20
+    36120 guitar D1 24 20
+    36120 guitar A1 24 20
+    36120 guitar D2 24 20
+    36144 guitar G#2 48 20
+    36144 guitar D#2 48 20
+    36144 guitar G#1 48 20
+    36192 guitar G1 24 20
+    36192 guitar D2 24 20
+    36192 guitar G2 24 20
+    36216 guitar F1 48 20
+    36216 guitar C2 48 20
+    36216 guitar F2 48 20
+    36264 guitar D1 36 20
+    36264 guitar A1 36 20
+    36264 guitar D2 36 20
+    36336 guitar D1 24 20
+    36336 guitar A1 24 20
+    36336 guitar D2 24 20
+    36360 guitar G#1 48 20
+    36360 guitar D#2 48 20
+    36360 guitar G#2 48 20
+    36408 guitar D1 24 20
+    36408 guitar A1 24 20
+    36408 guitar D2 24 20
+    36432 guitar D#2 48 20
+    36432 guitar G#2 48 20
+    36432 guitar G#1 48 20
+    36480 guitar D1 36 20
+    36480 guitar A1 36 20
+    36480 guitar D2 36 20
+    36552 guitar D1 24 20
+    36552 guitar A1 24 20
+    36552 guitar D2 24 20
+    36576 guitar G#1 48 20
+    36576 guitar D#2 48 20
+    36576 guitar G#2 48 20
+    36624 guitar D1 24 20
+    36624 guitar A1 24 20
+    36624 guitar D2 24 20
+    36648 guitar G#1 48 20
+    36648 guitar D#2 48 20
+    36648 guitar G#2 48 20
+    36696 guitar D1 24 20
+    36696 guitar A1 24 20
+    36696 guitar D2 24 20
+    36720 guitar G#2 48 20
+    36720 guitar D#2 48 20
+    36720 guitar G#1 48 20
+    36768 guitar G1 24 20
+    36768 guitar D2 24 20
+    36768 guitar G2 24 20
+    36792 guitar F1 48 20
+    36792 guitar C2 48 20
+    36792 guitar F2 48 20
+    36840 guitar D1 48 20
+    36840 guitar A1 48 20
+    36840 guitar D2 48 20
+6960 bass D0 24 79
+6984 bass D0 24 79
+7032 bass D0 24 79
+7056 bass D0 24 79
+7104 bass D0 24 79
+7176 bass D0 24 79
+7200 bass D0 24 79
+7248 bass D0 24 79
+7272 bass D0 24 79
+7320 bass D0 24 79
+7536 bass D0 24 79
+7560 bass D0 24 79
+7608 bass D0 24 79
+7632 bass D0 24 79
+7680 bass D0 24 79
+7752 bass D0 24 79
+7824 bass D0 24 79
+7848 bass D0 24 79
+7896 bass F0 24 79
+7968 bass D0 24 79
+8112 bass D0 24 79
+8136 bass D0 24 79
+8184 bass D0 24 79
+8208 bass D0 24 79
+8280 bass D0 24 79
+8328 bass D0 24 79
+8352 bass D0 24 79
+8400 bass D0 24 79
+8472 bass A0 24 79
+8616 bass D0 24 79
+8640 bass D0 24 79
+8712 bass D0 24 79
+8760 bass D0 24 79
+8784 bass D0 24 79
+8832 bass D0 24 79
+8856 bass D0 24 79
+8904 bass D0 24 79
+8928 bass D0 24 79
+8976 bass D0 24 79
+9048 bass D0 24 79
+9264 bass D0 24 79
+9288 bass D0 24 79
+9312 bass D0 24 79
+9336 bass D0 24 79
+9360 bass D0 24 79
+9408 bass D0 24 79
+9480 bass D0 24 79
+9504 bass D0 24 79
+9528 bass D0 24 79
+9552 bass D0 24 79
+9576 bass D0 24 79
+9624 bass D0 24 79
+9768 bass D0 24 79
+9792 bass D0 24 79
+9864 bass D0 24 79
+9912 bass D0 24 79
+9936 bass D0 24 79
+10008 bass D0 24 79
+10056 bass D0 24 79
+10080 bass D0 24 79
+10128 bass D0 24 79
+10152 bass D0 24 79
+10200 bass D0 24 79
+10272 bass D0 24 79
+10344 bass D0 24 79
+10368 bass D0 24 79
+10440 bass D0 24 79
+10488 bass D0 24 79
+10512 bass D0 24 79
+10560 bass D0 24 79
+10656 bass D0 24 79
+10704 bass D0 24 79
+10776 bass A0 24 79
+10872 bass D0 24 79
+10920 bass D0 24 79
+10944 bass D0 24 79
+11016 bass D#0 24 79
+11064 bass E0 24 79
+11088 bass F0 24 79
+11136 bass F#0 24 79
+11232 bass G0 24 79
+11280 bass G#0 24 79
+11352 bass A0 24 79
+12744 bass D0 24 79
+12744 bass D1 24 79
+12792 bass D0 24 79
+12792 bass D1 24 79
+12816 bass D0 24 79
+12816 bass D1 24 79
+12888 bass D0 24 79
+12888 bass D1 24 79
+12936 bass D0 24 79
+12936 bass D1 24 79
+12960 bass D0 24 79
+12960 bass D1 24 79
+13008 bass C#0 24 79
+13008 bass C#1 24 79
+13080 bass C#0 24 79
+13080 bass C#1 24 79
+13176 bass C#0 24 79
+13176 bass C#1 24 79
+13248 bass C#0 24 79
+13248 bass C#1 24 79
+13296 bass C0 24 79
+13296 bass C1 24 79
+13320 bass C0 24 79
+13320 bass C1 24 79
+13368 bass C0 24 79
+13368 bass C1 24 79
+13392 bass C0 24 79
+13392 bass C1 24 79
+13440 bass C0 24 79
+13440 bass C1 24 79
+13464 bass D0 24 79
+13464 bass D1 24 79
+13536 bass E0 24 79
+13536 bass E1 24 79
+13584 bass G0 24 79
+13584 bass G1 24 79
+13656 bass A0 24 79
+13656 bass A1 24 79
+13824 bass A1 24 79
+13824 bass A0 24 79
+13968 bass A1 24 79
+13968 bass A0 24 79
+14112 bass A1 24 79
+14112 bass A0 24 79
+14160 bass A1 24 79
+14160 bass A0 24 79
+14184 bass G1 24 79
+14184 bass G0 24 79
+14232 bass A1 24 79
+14232 bass A0 24 79
+14448 bass G0 24 79
+14448 bass G1 24 79
+14472 bass A1 24 79
+14472 bass A0 24 79
+14520 bass A1 24 79
+14520 bass A0 24 79
+14544 bass A1 24 79
+14544 bass A0 24 79
+14592 bass A1 24 79
+14592 bass A0 24 79
+14616 bass A1 24 79
+14616 bass A0 24 79
+14664 bass G1 24 79
+14664 bass G0 24 79
+14688 bass A1 24 79
+14688 bass A0 24 79
+14736 bass A1 24 79
+14736 bass A0 24 79
+14808 bass A1 24 79
+14808 bass A0 24 79
+14976 bass A1 24 79
+14976 bass A0 24 79
+15120 bass A1 24 79
+15120 bass A0 24 79
+15192 bass A1 24 79
+15192 bass A0 24 79
+15240 bass A1 24 79
+15240 bass A0 24 79
+15264 bass A1 24 79
+15264 bass A0 24 79
+15312 bass A1 24 79
+15312 bass A0 24 79
+15336 bass A1 24 79
+15336 bass A0 24 79
+15384 bass A1 24 79
+15384 bass A0 24 79
+15600 bass G1 24 79
+15600 bass G0 24 79
+15624 bass A1 24 79
+15624 bass A0 24 79
+15672 bass A1 24 79
+15672 bass A0 24 79
+15696 bass A1 24 79
+15696 bass A0 24 79
+15744 bass A1 24 79
+15744 bass A0 24 79
+15768 bass A1 24 79
+15768 bass A0 24 79
+15816 bass G1 24 79
+15816 bass G0 24 79
+15840 bass A1 24 79
+15840 bass A0 24 79
+15888 bass A1 24 79
+15888 bass A0 24 79
+15960 bass G1 24 79
+15960 bass G0 24 79
+16032 bass F0 24 79
+16032 bass F1 24 79
+17328 bass D0 24 79
+17352 bass D0 24 79
+17400 bass D0 24 79
+17424 bass D0 24 79
+17544 bass D0 24 79
+17568 bass D0 24 79
+17616 bass D0 24 79
+17688 bass D0 24 79
+17904 bass D0 24 79
+17928 bass D0 24 79
+17976 bass D0 24 79
+18000 bass D0 24 79
+18048 bass D0 24 79
+18072 bass D0 24 79
+18120 bass D0 24 79
+18144 bass D0 24 79
+18192 bass D0 24 79
+18264 bass D0 24 79
+18480 bass A0 24 79
+18504 bass A0 24 79
+18528 bass A0 24 79
+18552 bass A0 24 79
+18576 bass A0 24 79
+18624 bass A0 24 79
+18696 bass A0 24 79
+18720 bass A0 24 79
+18744 bass A0 24 79
+18768 bass A0 24 79
+18792 bass A0 24 79
+18840 bass A0 24 79
+18984 bass D0 24 79
+19008 bass D0 24 79
+19080 bass D0 24 79
+19128 bass D0 24 79
+19152 bass D0 24 79
+19200 bass D0 24 79
+19224 bass D0 24 79
+19272 bass D0 24 79
+19296 bass D0 24 79
+19344 bass D0 24 79
+19368 bass D0 24 79
+19416 bass D0 24 79
+19488 bass D0 24 79
+19632 bass D0 24 79
+19656 bass D0 24 79
+19704 bass D0 24 79
+19728 bass D0 24 79
+19776 bass D0 24 79
+19848 bass D0 24 79
+19872 bass D0 24 79
+19920 bass D0 24 79
+19992 bass D0 24 79
+20208 bass D0 24 79
+20232 bass D0 24 79
+20280 bass D0 24 79
+20304 bass D0 24 79
+20352 bass D0 24 79
+20376 bass D#0 24 79
+20424 bass E0 24 79
+20448 bass F0 24 79
+20496 bass F#0 24 79
+20520 bass G0 24 79
+20568 bass A0 24 79
+20736 bass A1 24 79
+20736 bass A0 24 79
+20880 bass A1 24 79
+20880 bass A0 24 79
+21024 bass A1 24 79
+21024 bass A0 24 79
+21072 bass A1 24 79
+21072 bass A0 24 79
+21096 bass G1 24 79
+21096 bass G0 24 79
+21144 bass A1 24 79
+21144 bass A0 24 79
+21360 bass G1 24 79
+21360 bass G0 24 79
+21384 bass A1 24 79
+21384 bass A0 24 79
+21432 bass A1 24 79
+21432 bass A0 24 79
+21456 bass A1 24 79
+21456 bass A0 24 79
+21504 bass A1 24 79
+21504 bass A0 24 79
+21528 bass A1 24 79
+21528 bass A0 24 79
+21576 bass G1 24 79
+21576 bass G0 24 79
+21600 bass A1 24 79
+21600 bass A0 24 79
+21648 bass A1 24 79
+21648 bass A0 24 79
+21720 bass A1 24 79
+21720 bass A0 24 79
+21888 bass A1 24 79
+21888 bass A0 24 79
+22032 bass A1 24 79
+22032 bass A0 24 79
+22104 bass A1 24 79
+22104 bass A0 24 79
+22152 bass A1 24 79
+22152 bass A0 24 79
+22176 bass A1 24 79
+22176 bass A0 24 79
+22224 bass A1 24 79
+22224 bass A0 24 79
+22248 bass A1 24 79
+22248 bass A0 24 79
+22296 bass A1 24 79
+22296 bass A0 24 79
+22512 bass G1 24 79
+22512 bass G0 24 79
+22536 bass A1 24 79
+22536 bass A0 24 79
+22584 bass A1 24 79
+22584 bass A0 24 79
+22608 bass A1 24 79
+22608 bass A0 24 79
+22656 bass A1 24 79
+22656 bass A0 24 79
+22680 bass A1 24 79
+22680 bass A0 24 79
+22728 bass G1 24 79
+22728 bass G0 24 79
+22752 bass A1 24 79
+22752 bass A0 24 79
+22800 bass A1 24 79
+22800 bass A0 24 79
+22824 bass A1 24 79
+22824 bass A0 24 79
+22872 bass G1 24 79
+22872 bass G0 24 79
+22944 bass F1 24 79
+22944 bass F0 24 79
+24264 bass D1 24 79
+24264 bass D0 24 79
+24312 bass D1 24 79
+24312 bass D0 24 79
+24336 bass D1 24 79
+24336 bass D0 24 79
+24408 bass D1 24 79
+24408 bass D0 24 79
+24456 bass D1 24 79
+24456 bass D0 24 79
+24480 bass D1 24 79
+24480 bass D0 24 79
+24528 bass C#1 24 79
+24528 bass C#0 24 79
+24600 bass C#1 24 79
+24600 bass C#0 24 79
+24696 bass C#1 24 79
+24696 bass C#0 24 79
+24768 bass C#1 24 79
+24768 bass C#0 24 79
+24816 bass C0 24 79
+24816 bass C1 24 79
+24840 bass C0 24 79
+24840 bass C1 24 79
+24888 bass C1 24 79
+24888 bass C0 24 79
+24912 bass C1 24 79
+24912 bass C0 24 79
+24960 bass C1 24 79
+24960 bass C0 24 79
+24984 bass D0 24 79
+24984 bass D1 24 79
+25056 bass B0 24 79
+25104 bass B0 24 79
+25176 bass B0 24 79
+27696 bass D1 24 79
+27720 bass D1 24 79
+27744 bass D1 24 79
+27768 bass D1 24 79
+27792 bass D1 24 79
+27840 bass D1 24 79
+27912 bass D1 24 79
+27936 bass D1 24 79
+27960 bass D1 24 79
+27984 bass D1 24 79
+28008 bass D1 24 79
+28056 bass D1 24 79
+28272 bass D1 24 79
+28296 bass D1 24 79
+28320 bass D1 24 79
+28344 bass D1 24 79
+28368 bass D1 24 79
+28416 bass D1 24 79
+28488 bass D1 24 79
+28512 bass D1 24 79
+28536 bass D1 24 79
+28560 bass D1 24 79
+28584 bass D1 24 79
+28632 bass D1 24 79
+28848 bass D1 24 79
+28872 bass D1 24 79
+28896 bass D1 24 79
+28920 bass D1 24 79
+28944 bass D1 24 79
+28992 bass D1 24 79
+29064 bass D1 24 79
+29088 bass D1 24 79
+29112 bass D1 24 79
+29136 bass D1 24 79
+29160 bass D1 24 79
+29208 bass D1 24 79
+29424 bass D1 24 79
+29448 bass D1 24 79
+29472 bass D1 24 79
+29496 bass D1 24 79
+29520 bass D1 24 79
+29568 bass D1 24 79
+29640 bass D2 24 79
+29664 bass D2 24 79
+29688 bass D2 24 79
+29712 bass D2 24 79
+29736 bass D2 24 79
+29784 bass D2 24 79
+29952 bass A1 24 79
+29952 bass A0 24 79
+30096 bass A1 24 79
+30096 bass A0 24 79
+30240 bass A1 24 79
+30240 bass A0 24 79
+30288 bass A1 24 79
+30288 bass A0 24 79
+30312 bass A1 24 79
+30312 bass A0 24 79
+30360 bass A1 24 79
+30360 bass A0 24 79
+30576 bass G1 24 79
+30576 bass G0 24 79
+30600 bass A1 24 79
+30600 bass A0 24 79
+30648 bass A1 24 79
+30648 bass A0 24 79
+30672 bass A1 24 79
+30672 bass A0 24 79
+30720 bass A1 24 79
+30720 bass A0 24 79
+30744 bass A1 24 79
+30744 bass A0 24 79
+30792 bass G1 24 79
+30792 bass G0 24 79
+30816 bass A1 24 79
+30816 bass A0 24 79
+30864 bass A1 24 79
+30864 bass A0 24 79
+30888 bass G1 24 79
+30888 bass G0 24 79
+30936 bass A1 24 79
+30936 bass A0 24 79
+31080 bass G#1 24 79
+31080 bass G#0 24 79
+31104 bass A1 24 79
+31104 bass A0 24 79
+31248 bass A1 24 79
+31248 bass A0 24 79
+31320 bass A1 24 79
+31320 bass A0 24 79
+31368 bass A1 24 79
+31368 bass A0 24 79
+31392 bass A1 24 79
+31392 bass A0 24 79
+31440 bass A1 24 79
+31440 bass A0 24 79
+31464 bass G1 24 79
+31464 bass G0 24 79
+31512 bass A1 24 79
+31512 bass A0 24 79
+31728 bass G#1 24 79
+31728 bass G#0 24 79
+31752 bass A1 24 79
+31752 bass A0 24 79
+31800 bass A1 24 79
+31800 bass A0 24 79
+31824 bass A1 24 79
+31824 bass A0 24 79
+31896 bass A1 24 79
+31896 bass A0 24 79
+31944 bass G1 24 79
+31944 bass G0 24 79
+31968 bass A1 24 79
+31968 bass A0 24 79
+32016 bass A1 24 79
+32016 bass A0 24 79
+32040 bass A1 24 79
+32040 bass A0 24 79
+32088 bass G1 24 79
+32088 bass G0 24 79
+32160 bass F1 24 79
+32160 bass F0 24 79
+32256 bass A1 24 79
+32256 bass A0 24 79
+32400 bass A1 24 79
+32400 bass A0 24 79
+32544 bass A1 24 79
+32544 bass A0 24 79
+32592 bass A1 24 79
+32592 bass A0 24 79
+32616 bass G1 24 79
+32616 bass G0 24 79
+32664 bass A1 24 79
+32664 bass A0 24 79
+32880 bass G1 24 79
+32880 bass G0 24 79
+32904 bass A1 24 79
+32904 bass A0 24 79
+32952 bass A1 24 79
+32952 bass A0 24 79
+32976 bass A1 24 79
+32976 bass A0 24 79
+33024 bass A1 24 79
+33024 bass A0 24 79
+33048 bass A1 24 79
+33048 bass A0 24 79
+33096 bass G1 24 79
+33096 bass G0 24 79
+33120 bass A1 24 79
+33120 bass A0 24 79
+33168 bass A1 24 79
+33168 bass A0 24 79
+33192 bass G1 24 79
+33192 bass G0 24 79
+33240 bass A1 24 79
+33240 bass A0 24 79
+33384 bass G#1 24 79
+33384 bass G#0 24 79
+33408 bass A1 24 79
+33408 bass A0 24 79
+33552 bass A1 24 79
+33552 bass A0 24 79
+33624 bass A1 24 79
+33624 bass A0 24 79
+33672 bass A1 24 79
+33672 bass A0 24 79
+33696 bass A1 24 79
+33696 bass A0 24 79
+33744 bass A1 24 79
+33744 bass A0 24 79
+33768 bass G1 24 79
+33768 bass G0 24 79
+33816 bass A1 24 79
+33816 bass A0 24 79
+34032 bass G1 24 79
+34032 bass G0 24 79
+34056 bass A1 24 79
+34056 bass A0 24 79
+34104 bass A1 24 79
+34104 bass A0 24 79
+34128 bass A1 24 79
+34128 bass A0 24 79
+34200 bass A1 24 79
+34200 bass A0 24 79
+34248 bass A1 24 79
+34248 bass A0 24 79
+34272 bass A1 24 79
+34272 bass A0 24 79
+34320 bass A1 24 79
+34320 bass A0 24 79
+34344 bass A1 24 79
+34344 bass A0 24 79
+34392 bass G1 24 79
+34392 bass G0 24 79
+34464 bass F1 24 79
+34464 bass F0 24 79
+34608 bass D1 24 79
+34632 bass D1 24 79
+34656 bass D1 24 79
+34680 bass D1 24 79
+34704 bass D1 24 79
+34752 bass D1 24 79
+34824 bass D1 24 79
+34848 bass D1 24 79
+34872 bass D1 24 79
+34896 bass D1 24 79
+34920 bass D1 24 79
+34968 bass D1 24 79
+35184 bass D1 24 79
+35208 bass D1 24 79
+35232 bass D1 24 79
+35256 bass D1 24 79
+35280 bass D1 24 79
+35328 bass D1 24 79
+35400 bass D1 24 79
+35424 bass D1 24 79
+35448 bass D1 24 79
+35472 bass D1 24 79
+35496 bass D1 24 79
+35544 bass D1 24 79
+35760 bass D1 24 79
+35784 bass D1 24 79
+35808 bass D1 24 79
+35832 bass D1 24 79
+35856 bass D1 24 79
+35904 bass D1 24 79
+35976 bass D1 24 79
+36000 bass D1 24 79
+36024 bass D1 24 79
+36048 bass D1 24 79
+36072 bass D1 24 79
+36120 bass D1 24 79
+36336 bass D1 24 79
+36360 bass D1 24 79
+36384 bass D1 24 79
+36408 bass D1 24 79
+36432 bass D1 24 79
+36480 bass D1 24 79
+36552 bass D1 24 79
+36576 bass D1 24 79
+36600 bass D1 24 79
+36624 bass D1 24 79
+36648 bass D1 24 79
+36696 bass D1 24 79
+11520 lead D3 48 52
+11544 lead D3 48 52
+11568 lead D3 24 52
+11592 lead A3 48 52
+11616 lead A3 48 52
+11640 lead A3 48 52
+11664 lead A3 48 52
+11688 lead A3 48 52
+11712 lead A3 48 52
+11736 lead A3 48 52
+11760 lead A3 24 52
+11784 lead C#3 48 52
+11808 lead C#3 48 52
+11832 lead C#3 24 52
+11856 lead A3 48 52
+11880 lead A3 48 52
+11904 lead A3 48 52
+11928 lead A3 48 52
+11952 lead A3 48 52
+11976 lead A3 48 52
+12000 lead A3 48 52
+12024 lead A3 48 52
+12048 lead A3 24 52
+12072 lead C3 48 52
+12096 lead C3 48 52
+12120 lead C3 24 52
+12144 lead A3 48 52
+12168 lead A3 48 52
+12192 lead A3 48 52
+12216 lead A3 48 52
+12240 lead A3 48 52
+12264 lead A3 48 52
+12288 lead A3 48 52
+12312 lead A3 48 52
+12336 lead A3 24 52
+12360 lead G3 48 52
+12384 lead G3 48 52
+12408 lead G3 24 52
+12432 lead A3 48 52
+12456 lead A3 48 52
+12480 lead A3 48 52
+12504 lead A3 48 52
+12528 lead A3 48 52
+12552 lead A3 48 52
+12576 lead A3 48 52
+12600 lead A3 48 52
+12624 lead A3 24 52
+12648 lead D3 48 52
+12672 lead D3 48 52
+12696 lead D3 24 52
+12720 lead A3 48 52
+12744 lead A3 48 52
+12768 lead A3 48 52
+12792 lead A3 48 52
+12816 lead A3 48 52
+12840 lead A3 48 52
+12864 lead A3 48 52
+12888 lead A3 48 52
+12912 lead A3 24 52
+12936 lead C#3 48 52
+12960 lead C#3 48 52
+12984 lead C#3 24 52
+13008 lead A3 48 52
+13032 lead A3 48 52
+13056 lead A3 48 52
+13080 lead A3 48 52
+13104 lead A3 48 52
+13128 lead A3 48 52
+13152 lead A3 48 52
+13176 lead A3 48 52
+13200 lead A3 24 52
+13224 lead C3 48 52
+13248 lead C3 48 52
+13272 lead C3 24 52
+13296 lead A3 48 52
+13320 lead A3 48 52
+13344 lead A3 48 52
+13368 lead A3 48 52
+13392 lead A3 48 52
+13416 lead A3 48 52
+13440 lead A3 48 52
+13464 lead A3 48 52
+13488 lead A3 24 52
+13512 lead G3 48 52
+13536 lead G3 48 52
+13560 lead G3 24 52
+13584 lead A3 48 52
+13608 lead A3 48 52
+13632 lead A3 48 52
+13656 lead A3 24 52
+17280 lead D2 24 52
+17304 lead D2 24 52
+17328 lead D2 24 52
+17352 lead D2 24 52
+17376 lead D2 24 52
+17400 lead D2 24 52
+17424 lead D2 24 52
+17448 lead D2 24 52
+17472 lead D2 24 52
+17496 lead D2 24 52
+17520 lead D2 24 52
+17544 lead D2 24 52
+17568 lead D2 24 52
+17592 lead D2 24 52
+17616 lead D2 24 52
+17640 lead D2 24 52
+17664 lead D2 24 52
+17688 lead D2 24 52
+17712 lead D2 24 52
+17736 lead D2 24 52
+17760 lead D2 24 52
+17784 lead D2 24 52
+17808 lead D2 24 52
+17832 lead D2 24 52
+17856 lead D3 24 52
+17856 lead C3 24 52
+17880 lead D3 24 52
+17880 lead C3 24 52
+17904 lead D3 24 52
+17904 lead C3 24 52
+17928 lead D3 24 52
+17928 lead C3 24 52
+17952 lead D3 24 52
+17952 lead C3 24 52
+17976 lead D3 24 52
+17976 lead C3 24 52
+18000 lead D3 24 52
+18000 lead C3 24 52
+18024 lead D3 24 52
+18024 lead C3 24 52
+18048 lead D3 24 52
+18048 lead C3 24 52
+18072 lead D3 24 52
+18072 lead C3 24 52
+18096 lead D3 24 52
+18096 lead C3 24 52
+18120 lead D3 24 52
+18120 lead C3 24 52
+18144 lead D3 24 52
+18144 lead C3 24 52
+18168 lead D3 24 52
+18168 lead C3 24 52
+18192 lead D3 24 52
+18192 lead C3 24 52
+18216 lead D3 24 52
+18216 lead C3 24 52
+18240 lead D3 24 52
+18240 lead C3 24 52
+18264 lead D3 24 52
+18264 lead C3 24 52
+18288 lead D3 24 52
+18288 lead C3 24 52
+18312 lead D3 24 52
+18312 lead C3 24 52
+18336 lead D3 24 52
+18336 lead C3 24 52
+18360 lead D3 24 52
+18360 lead C3 24 52
+18384 lead D3 24 52
+18384 lead C3 24 52
+18408 lead D3 24 52
+18408 lead C3 24 52
+18432 lead D2 24 52
+18456 lead D2 24 52
+18480 lead D2 24 52
+18504 lead D2 24 52
+18528 lead D2 24 52
+18552 lead D2 24 52
+18576 lead D2 24 52
+18600 lead D2 24 52
+18624 lead D2 24 52
+18648 lead D2 24 52
+18672 lead D2 24 52
+18696 lead D2 24 52
+18720 lead D2 24 52
+18744 lead D2 24 52
+18768 lead D2 24 52
+18792 lead D2 24 52
+18816 lead D2 24 52
+18840 lead D2 24 52
+18864 lead D2 24 52
+18888 lead D2 24 52
+18912 lead D2 24 52
+18936 lead D2 24 52
+18960 lead D2 24 52
+18984 lead D2 24 52
+19008 lead D3 24 52
+19008 lead C3 24 52
+19032 lead D3 24 52
+19032 lead C3 24 52
+19056 lead D3 24 52
+19056 lead C3 24 52
+19080 lead D3 24 52
+19080 lead C3 24 52
+19104 lead D3 24 52
+19104 lead C3 24 52
+19128 lead D3 24 52
+19128 lead C3 24 52
+19152 lead D3 24 52
+19152 lead C3 24 52
+19176 lead D3 24 52
+19176 lead C3 24 52
+19200 lead D3 24 52
+19200 lead C3 24 52
+19224 lead D3 24 52
+19224 lead C3 24 52
+19248 lead D3 24 52
+19248 lead C3 24 52
+19272 lead D3 24 52
+19272 lead C3 24 52
+19296 lead D3 24 52
+19296 lead C3 24 52
+19320 lead D3 24 52
+19320 lead C3 24 52
+19344 lead D3 24 52
+19344 lead C3 24 52
+19368 lead D3 24 52
+19368 lead C3 24 52
+19392 lead D3 24 52
+19392 lead C3 24 52
+19416 lead D3 24 52
+19416 lead C3 24 52
+19440 lead D3 24 52
+19440 lead C3 24 52
+19464 lead D3 24 52
+19464 lead C3 24 52
+19488 lead D3 24 52
+19488 lead C3 24 52
+19512 lead D3 24 52
+19512 lead C3 24 52
+19536 lead D3 24 52
+19536 lead C3 24 52
+19560 lead D3 24 52
+19560 lead C3 24 52
+19584 lead D3 24 52
+19608 lead D3 24 52
+19632 lead D3 24 52
+19656 lead D3 24 52
+19680 lead D3 24 52
+19704 lead D3 24 52
+19728 lead D3 24 52
+19752 lead D3 24 52
+19776 lead D3 24 52
+19800 lead D3 24 52
+19824 lead D3 24 52
+19848 lead D3 24 52
+19872 lead D3 24 52
+19896 lead D3 24 52
+19920 lead D3 24 52
+19944 lead D3 24 52
+19968 lead D3 24 52
+19992 lead D3 24 52
+20016 lead D3 24 52
+20040 lead D3 24 52
+20064 lead D3 24 52
+20088 lead D3 24 52
+20112 lead D3 24 52
+20136 lead D3 24 52
+20160 lead D3 24 52
+20184 lead D3 24 52
+20208 lead D3 24 52
+20232 lead D3 24 52
+20256 lead D3 24 52
+20280 lead D3 24 52
+20304 lead D3 24 52
+20328 lead D3 24 52
+20352 lead D3 24 52
+20376 lead D3 24 52
+20400 lead D3 24 52
+20424 lead D3 24 52
+20424 lead G4 24 52
+20448 lead A4 24 52
+20448 lead G4 24 52
+20448 lead D4 24 52
+20472 lead A4 24 52
+20472 lead G4 24 52
+20472 lead D4 24 52
+20496 lead A4 24 52
+20496 lead G4 24 52
+20496 lead D4 24 52
+20520 lead A4 24 52
+20520 lead G4 24 52
+20520 lead D4 24 52
+20520 lead D4 24 52
+20544 lead A4 24 52
+20544 lead G4 24 52
+20544 lead D4 24 52
+20568 lead D4 24 52
+20568 lead A4 24 52
+20568 lead G4 24 52
+20592 lead A4 24 52
+20592 lead G4 24 52
+20592 lead D4 24 52
+20616 lead D4 24 52
+20616 lead A4 24 52
+20616 lead G4 24 52
+20640 lead D4 24 52
+20640 lead A4 24 52
+20640 lead G4 24 52
+20664 lead D4 24 52
+20664 lead A4 24 52
+20664 lead G4 24 52
+20688 lead D4 24 52
+20688 lead A4 24 52
+20688 lead G4 24 52
+20712 lead D4 24 52
+20712 lead A4 24 52
+20712 lead G4 24 52
+23040 lead D3 24 52
+23064 lead D3 24 52
+23088 lead D3 24 52
+23112 lead A3 48 52
+23136 lead A3 48 52
+23160 lead A3 48 52
+23184 lead A3 48 52
+23208 lead A3 48 52
+23232 lead A3 48 52
+23256 lead A3 48 52
+23280 lead A3 24 52
+23304 lead C#3 24 52
+23328 lead C#3 24 52
+23352 lead C#3 24 52
+23376 lead A3 48 52
+23400 lead A3 48 52
+23424 lead A3 48 52
+23448 lead A3 48 52
+23472 lead A3 48 52
+23496 lead A3 48 52
+23520 lead A3 48 52
+23544 lead A3 48 52
+23568 lead A3 24 52
+23592 lead C3 24 52
+23616 lead C3 24 52
+23640 lead C3 24 52
+23664 lead A3 48 52
+23688 lead A3 48 52
+23712 lead A3 48 52
+23736 lead A3 48 52
+23760 lead A3 48 52
+23784 lead A3 48 52
+23808 lead A3 48 52
+23832 lead A3 48 52
+23856 lead A3 24 52
+23880 lead G3 24 52
+23904 lead G3 24 52
+23928 lead G3 24 52
+23952 lead A3 48 52
+23976 lead A3 48 52
+24000 lead A3 48 52
+24024 lead A3 48 52
+24048 lead A3 48 52
+24072 lead A3 48 52
+24096 lead A3 48 52
+24120 lead A3 48 52
+24144 lead A3 24 52
+24168 lead D3 24 52
+24192 lead D3 24 52
+24216 lead D3 24 52
+24240 lead A3 48 52
+24264 lead A3 48 52
+24288 lead A3 48 52
+24312 lead A3 48 52
+24336 lead A3 48 52
+24360 lead A3 48 52
+24384 lead A3 48 52
+24408 lead A3 48 52
+24432 lead A3 24 52
+24456 lead C#3 24 52
+24480 lead C#3 24 52
+24504 lead C#3 24 52
+24528 lead A3 48 52
+24552 lead A3 48 52
+24576 lead A3 48 52
+24600 lead A3 48 52
+24624 lead A3 48 52
+24648 lead A3 48 52
+24672 lead A3 48 52
+24696 lead A3 48 52
+24720 lead A3 24 52
+24744 lead C3 24 52
+24768 lead C3 24 52
+24792 lead C3 24 52
+24816 lead A3 48 52
+24840 lead A3 48 52
+24864 lead A3 48 52
+24888 lead A3 48 52
+24912 lead A3 48 52
+24936 lead A3 48 52
+24960 lead A3 48 52
+24984 lead A3 48 52
+25008 lead A3 24 52
+25032 lead G3 24 52
+25056 lead G3 24 52
+25080 lead G3 24 52
+25104 lead A3 48 52
+25128 lead A3 48 52
+25152 lead A3 48 52
+25176 lead A3 48 52
+25200 lead A3 48 52
+25224 lead A3 48 52
+25248 lead A3 48 52
+25272 lead A3 48 52
+25296 lead A3 48 52
+25320 lead A3 24 52
+34560 lead D2 24 52
+34584 lead D2 24 52
+34608 lead D2 24 52
+34632 lead D2 24 52
+34656 lead D2 24 52
+34680 lead D2 24 52
+34704 lead D2 24 52
+34728 lead D2 24 52
+34752 lead D2 24 52
+34776 lead D2 24 52
+34800 lead D2 24 52
+34824 lead D2 24 52
+34848 lead D2 24 52
+34872 lead D2 24 52
+34896 lead D2 24 52
+34920 lead D2 24 52
+34944 lead D2 24 52
+34968 lead D2 24 52
+34992 lead D2 24 52
+35016 lead D2 24 52
+35040 lead D2 24 52
+35064 lead C3 24 52
+35088 lead C3 24 52
+35112 lead C3 24 52
+35136 lead D3 24 52
+35160 lead D3 24 52
+35184 lead D3 24 52
+35208 lead D3 24 52
+35232 lead D3 24 52
+35256 lead D3 24 52
+35280 lead D3 24 52
+35304 lead D3 24 52
+35328 lead D3 24 52
+35352 lead D3 24 52
+35376 lead D3 24 52
+35400 lead D3 24 52
+35424 lead D3 24 52
+35448 lead D3 24 52
+35472 lead D3 24 52
+35496 lead D3 24 52
+35520 lead D3 24 52
+35544 lead D3 24 52
+35568 lead D3 24 52
+35592 lead D3 24 52
+35616 lead D3 24 52
+35640 lead D3 24 52
+35664 lead D3 24 52
+35688 lead D3 24 52
+35712 lead F2 24 52
+35736 lead F2 24 52
+35760 lead F2 24 52
+35784 lead F2 24 52
+35808 lead F2 24 52
+35832 lead F2 24 52
+35856 lead F2 24 52
+35880 lead F2 24 52
+35904 lead F2 24 52
+35928 lead F2 24 52
+35952 lead F2 24 52
+35976 lead F2 24 52
+36000 lead F2 24 52
+36024 lead F2 24 52
+36048 lead F2 24 52
+36072 lead F2 24 52
+36096 lead F2 24 52
+36120 lead F2 24 52
+36144 lead F2 24 52
+36168 lead F2 24 52
+36192 lead F2 24 52
+36216 lead A2 24 52
+36240 lead A2 24 52
+36264 lead A2 24 52
+36288 lead G#2 24 52
+36312 lead G#2 24 52
+36336 lead G#2 24 52
+36360 lead G#2 24 52
+36384 lead G#2 24 52
+36408 lead G#2 24 52
+36432 lead G#2 24 52
+36456 lead G#2 24 52
+36480 lead G#2 24 52
+36504 lead G#2 24 52
+36528 lead G#2 24 52
+36552 lead G#2 24 52
+36576 lead G2 24 52
+36600 lead G2 24 52
+36624 lead G2 24 52
+36648 lead G2 24 52
+36672 lead G2 24 52
+36696 lead G2 24 52
+36720 lead G2 24 52
+36744 lead G2 24 52
+36768 lead G2 24 52
+36792 lead G2 24 52
+36816 lead G2 24 52
+36840 lead G2 24 52
+end
